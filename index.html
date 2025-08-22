@@ -3,356 +3,409 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Serge Ouditt - Real Estate & Home Furnishing</title>
+    <title>Serge Ouditt - Real Estate & Home Furnishing Expert | Windsor, ON</title>
+    <meta name="description" content="Serge Ouditt - Your trusted RE/MAX real estate agent in Windsor, Ontario. Unique expertise in both real estate and furniture design. Find your dream home and furnish it beautifully.">
+    
+    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
     <style>
         body { font-family: 'Inter', sans-serif; }
+        .hero-bg {
+            background: linear-gradient(135deg, #fdfbf7 0%, rgba(198, 167, 127, 0.05) 100%);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #c6a77f, #a88965);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        .float-animation {
+            animation: float 6s ease-in-out infinite;
+        }
     </style>
 </head>
 <body class="bg-[#fdfbf7]">
-    <div class="relative size-full" data-name="Desktop" data-node-id="113:2068">
-        <div class="relative size-full" data-name="Desktop" data-node-id="113:2">
-            <div class="content-stretch flex flex-col items-start justify-center relative size-full">
-                <!-- Header -->
-                <div class="box-border content-stretch flex items-start justify-between px-[150px] py-5 relative shrink-0 w-full border-b-2 border-[#dad4cc]" data-name="Header" data-node-id="84:103">
-                    <a href="index.html" class="content-stretch flex gap-8 items-center justify-center relative shrink-0" data-name="Icon Group" data-node-id="84:104">
-                        <div class="bg-center bg-cover bg-no-repeat shrink-0 size-[60px]" data-name="g2 1" data-node-id="84:105" style="background-image: url('http://localhost:3845/assets/7ebb7b93933ebb384475def95a3523e5e239ea1b.png')"></div>
-                        <div class="font-medium leading-[0] not-italic relative shrink-0 text-[#1f1f1f] text-[20px] text-nowrap tracking-[-0.1px]" data-node-id="84:106">
-                            <p class="leading-[1.4] whitespace-pre">Serge Ouditt</p>
-                        </div>
-                        <div class="content-stretch flex gap-6 items-center justify-start relative shrink-0" data-name="Business Icons" data-node-id="84:107">
-                            <div class="bg-center bg-cover bg-no-repeat h-[42px] shrink-0 w-[39.207px]" data-name="remax1 1" data-node-id="84:108" style="background-image: url('http://localhost:3845/assets/7b4e5b5d3c737a2db62d9ee4e9d94f1325e1251e.png')"></div>
-                            <div class="bg-center bg-cover bg-no-repeat shrink-0 size-8" data-name="brick1 1" data-node-id="84:109" style="background-image: url('http://localhost:3845/assets/0ad45cd905c7a9b2cbe3f0504695a760ed217367.png')"></div>
-                        </div>
-                    </a>
-                    <div class="box-border content-stretch flex gap-8 items-center justify-start px-5 py-0 relative self-stretch shrink-0" data-name="Navbar" data-node-id="84:110">
-                        <a href="index.html" class="font-normal leading-[0] not-italic relative shrink-0 text-[#000000] hover:text-[#c6a77f] text-[16px] text-nowrap transition-colors" data-node-id="84:111">
-                            <p class="leading-[1.5] whitespace-pre">Home</p>
+    <!-- Enhanced Header -->
+    <div id="header-placeholder" data-current-page="home"></div>
+
+    <!-- Hero Section with Modern Design -->
+    <section class="hero-bg relative overflow-hidden">
+        <!-- Decorative Elements -->
+        <div class="absolute top-20 right-10 w-64 h-64 bg-[#c6a77f]/10 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-20 left-10 w-96 h-96 bg-[#c6a77f]/5 rounded-full blur-3xl"></div>
+        
+        <div class="container-responsive py-20 lg:py-32 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Left Content -->
+                <div class="animate-fade-in">
+                    <div class="inline-flex items-center gap-2 bg-white/80 backdrop-blur px-4 py-2 rounded-full mb-6">
+                        <span class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
+                        <span class="text-sm text-[#6b6b6b]">Available for consultations</span>
+                    </div>
+                    
+                    <h1 class="heading-hero text-[#1f1f1f] mb-6">
+                        Find Your Dream Home,
+                        <span class="text-gradient">Furnished Beautifully</span>
+                    </h1>
+                    
+                    <p class="text-lead mb-8">
+                        I'm Serge Ouditt, your trusted real estate partner in Windsor. With unique expertise in both property and furniture, 
+                        I don't just help you find a house – I help you create a home.
+                    </p>
+                    
+                    <div class="flex flex-wrap gap-4 mb-8">
+                        <a href="portfolio.html" class="btn btn-primary">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
+                            </svg>
+                            View Properties
                         </a>
-                        <a href="portfolio.html" class="font-normal leading-[0] not-italic relative shrink-0 text-[#000000] hover:text-[#c6a77f] text-[16px] text-nowrap transition-colors" data-node-id="84:112">
-                            <p class="leading-[1.5] whitespace-pre">Portfolio</p>
-                        </a>
-                        <a href="about.html" class="font-normal leading-[0] not-italic relative shrink-0 text-[#000000] hover:text-[#c6a77f] text-[16px] text-nowrap transition-colors" data-node-id="84:113">
-                            <p class="leading-[1.5] whitespace-pre">About</p>
-                        </a>
-                        <a href="contact.html" class="font-normal leading-[0] not-italic relative shrink-0 text-[#000000] hover:text-[#c6a77f] text-[16px] text-nowrap transition-colors" data-node-id="84:114">
-                            <p class="leading-[1.5] whitespace-pre">Contact</p>
-                        </a>
-                        <a href="market-insights.html" class="font-normal leading-[0] not-italic relative shrink-0 text-[#000000] hover:text-[#c6a77f] text-[16px] text-nowrap transition-colors" data-node-id="84:115">
-                            <p class="leading-[1.5] whitespace-pre">Market Insights</p>
-                        </a>
-                        <a href="contact.html" class="bg-[#c6a77f] hover:bg-[#b8986f] box-border content-stretch flex gap-2 items-center justify-center overflow-clip px-6 py-4 relative rounded-[9999px] shrink-0 transition-colors" data-node-id="84:116">
-                            <div class="font-normal leading-[0] not-italic relative shrink-0 text-[#1f1f1f] text-[13px] text-nowrap tracking-[0.13px]" data-node-id="84:117">
-                                <p class="leading-[1.6] whitespace-pre">Get in touch</p>
-                            </div>
+                        <a href="contact.html" class="btn btn-secondary">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                            </svg>
+                            Book Consultation
                         </a>
                     </div>
-                </div>
-                
-                <!-- Hero -->
-                <div class="bg-center bg-cover bg-no-repeat box-border content-stretch flex gap-12 items-center justify-center px-[150px] py-[88px] relative shrink-0 w-full" data-name="Hero" data-node-id="84:118" style="background-image: url('http://localhost:3845/assets/3db923a3f5241821a7418cd3551d6d9e44be9afa.png')">
-                    <div class="basis-0 flex flex-row grow items-center self-stretch shrink-0">
-                        <div class="basis-0 box-border content-stretch flex flex-col grow h-full items-center justify-center min-h-px min-w-px relative shadow-[0px_4px_4px_0px_rgba(0,0,0,0.25)] shrink-0" data-name="Section" data-node-id="84:119">
-                            <div class="bg-[rgba(253,251,247,0.3)] box-border content-stretch flex flex-col gap-20 items-center justify-start px-10 py-8 relative rounded-3xl shrink-0" data-node-id="84:120">
-                                <div class="content-stretch flex flex-col gap-8 items-center justify-start leading-[0] not-italic relative shrink-0 text-[#1f1f1f] text-center text-nowrap" data-node-id="84:121">
-                                    <div class="font-semibold relative shrink-0 text-[61px] tracking-[-1.22px]" data-node-id="84:122">
-                                        <p class="leading-[1.1] text-nowrap whitespace-pre">Build your dream space</p>
-                                    </div>
-                                    <div class="font-normal relative shrink-0 text-[39px] tracking-[-0.585px]" data-node-id="84:123">
-                                        <p class="leading-[1.2] text-nowrap whitespace-pre">Find and furnish your future home</p>
-                                    </div>
-                                </div>
-                                <div class="content-stretch flex gap-4 items-center justify-center relative shrink-0 w-full" data-name="Layout" data-node-id="84:124">
-                                    <div class="h-[238px] relative shrink-0 w-[321.267px]" data-name="k" data-node-id="84:125">
-                                        <div class="absolute bg-center bg-cover bg-no-repeat h-[237.884px] left-0 top-0 w-[357.174px]" data-name="Hero Image" data-node-id="84:127" style="background-image: url('http://localhost:3845/assets/6098e717c10654a49d83977b74fa450a43e7bfcf.png'); -webkit-mask-image: url('http://localhost:3845/assets/c2f9c9482a4bb17d297732d80a34efa9e6518980.svg'); mask-image: url('http://localhost:3845/assets/c2f9c9482a4bb17d297732d80a34efa9e6518980.svg'); -webkit-mask-size: 357px 238px; mask-size: 357px 238px; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; -webkit-mask-position: 0px; mask-position: 0px"></div>
-                                    </div>
-                                    <div class="content-stretch flex flex-col gap-[31px] items-start justify-center relative shrink-0" data-name="Hero Copy" data-node-id="84:128">
-                                        <div class="content-stretch flex items-start justify-start relative shrink-0" data-node-id="84:129">
-                                            <div class="font-medium leading-[0] not-italic relative shrink-0 text-[#1f1f1f] text-[39px] text-nowrap tracking-[-0.585px]" data-node-id="84:130">
-                                                <p class="leading-[1.2] whitespace-pre">Find the house you're looking for</p>
-                                            </div>
-                                        </div>
-                                        <div class="content-stretch flex gap-8 items-center justify-start relative shrink-0" data-name="Hero Input" data-node-id="84:131">
-                                            <div class="bg-[#ffffff] box-border content-stretch flex gap-32 items-center justify-start overflow-clip pl-6 pr-2 py-2 relative rounded-[9999px] shrink-0" data-node-id="84:132">
-                                                <div class="font-normal leading-[0] not-italic relative shrink-0 text-[#6b6b6b] text-[16px] text-nowrap" data-node-id="84:133">
-                                                    <p class="leading-[1.5] whitespace-pre">I'm looking for 1 bed 2 bath...</p>
-                                                </div>
-                                                <div class="bg-[#c6a77f] box-border content-stretch flex gap-2 items-center justify-center overflow-clip px-6 py-4 relative rounded-[9999px] shrink-0" data-node-id="84:134">
-                                                    <div class="font-normal leading-[0] not-italic relative shrink-0 text-[#1f1f1f] text-[16px] text-nowrap" data-node-id="84:135">
-                                                        <p class="leading-[1.5] whitespace-pre">Help me find it</p>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="bg-[48.44%_57.22%] bg-no-repeat bg-[length:111.17%_163.74%] h-[57px] shrink-0 w-[200px]" data-name="Remax Logo" data-node-id="84:136" style="background-image: url('http://localhost:3845/assets/75c7c090e80917118a9c56a779c3da36b28ef179.png')"></div>
-                                    </div>
-                                </div>
-                            </div>
+                    
+                    <!-- Trust Indicators -->
+                    <div class="flex flex-wrap gap-6">
+                        <div class="flex items-center gap-2">
+                            <svg class="w-5 h-5 text-[#c6a77f]" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-sm text-[#6b6b6b]">Licensed Realtor</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <svg class="w-5 h-5 text-[#c6a77f]" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-sm text-[#6b6b6b]">Furniture Expert</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <svg class="w-5 h-5 text-[#c6a77f]" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-sm text-[#6b6b6b]">500+ Happy Clients</span>
                         </div>
                     </div>
                 </div>
                 
-                <!-- Furniture -->
-                <div class="box-border content-stretch flex gap-12 items-center justify-center px-[150px] py-[88px] relative shrink-0 w-full" data-name="Furniture" data-node-id="84:137">
-                    <div class="basis-0 flex flex-row grow items-center self-stretch shrink-0">
-                        <div class="basis-0 content-stretch flex flex-col gap-14 grow h-full items-center justify-center min-h-px min-w-px relative shrink-0" data-name="Section" data-node-id="84:138">
-                            <div class="content-stretch flex flex-col gap-12 items-start justify-start max-w-[1217px] relative shrink-0 w-full" data-name="Layout" data-node-id="84:139">
-                                <div class="content-stretch flex gap-[26px] items-center justify-center relative shrink-0 w-full" data-node-id="84:141">
-                                    <div class="font-medium leading-[0] not-italic relative shrink-0 text-[#1f1f1f] text-[39px] text-nowrap tracking-[-0.585px]" data-node-id="84:142">
-                                        <p class="leading-[1.2] whitespace-pre">Make it feel like home</p>
-                                    </div>
-                                    <div class="bg-[42.31%_59.32%] bg-no-repeat bg-[length:110.57%_168.27%] h-[47px] shrink-0 w-[210px]" data-name="brick 2" data-node-id="84:143" style="background-image: url('http://localhost:3845/assets/4ccd2f0634e448594e909ea9aa0e9ea1ea258046.png')"></div>
-                                </div>
-                                <div class="content-stretch flex items-start justify-between relative shrink-0 w-[1218px]" data-node-id="84:250">
-                                    <div class="content-stretch flex flex-col gap-10 items-center justify-center relative shrink-0 w-[670px]" data-name="Furniture display" data-node-id="84:140">
-                                        <div class="content-stretch flex flex-col gap-10 items-start justify-start relative rounded-2xl shrink-0" data-node-id="84:144">
-                                            <div class="bg-center bg-cover bg-no-repeat rounded-lg shrink-0 size-[599px]" data-name="image 4" data-node-id="84:145" style="background-image: url('http://localhost:3845/assets/db7755bf1b197908bfe881c335435577e160da27.png')"></div>
-                                            <div class="absolute bg-center bg-cover bg-no-repeat left-[382px] rounded-lg size-[250px] top-[375px]" data-name="image 100" data-node-id="84:146" style="background-image: url('http://localhost:3845/assets/79585765589e9ee284ec7d24bf8dec66e127e40f.png')"></div>
-                                        </div>
-                                    </div>
-                                    <div class="content-stretch flex flex-col gap-12 items-start justify-center max-w-[1140px] relative shrink-0" data-name="Furniture Copy" data-node-id="84:147">
-                                        <div class="bg-center bg-cover bg-no-repeat h-[324px] rounded-lg shrink-0 w-[484px]" data-name="image 101" data-node-id="84:247" style="background-image: url('http://localhost:3845/assets/ce6ffe98e9c41812747e17e99671aa1338f62f0b.png')"></div>
-                                        <div class="content-stretch flex flex-col gap-8 items-start justify-start relative shrink-0 w-full" data-node-id="84:249">
-                                            <div class="font-normal leading-[0] min-w-full not-italic relative shrink-0 text-[#000000] text-[0px] tracking-[-0.31px]" data-node-id="84:148" style="width: min-content">
-                                                <p class="font-medium leading-[1.25] mb-0 text-[31px]">Furnishing support that saves you money</p>
-                                                <p class="leading-[1.25] mb-0 text-[16px]">&nbsp;</p>
-                                                <p class="leading-[1.5] text-[16px]">I'll help you select the right pieces — and use part of my commission from The Brick to help you recover the cost.</p>
-                                            </div>
-                                            <a href="about.html" class="bg-[#c6a77f] hover:bg-[#b8986f] box-border content-stretch flex gap-2 items-center justify-center overflow-clip px-6 py-4 relative rounded-[9999px] shrink-0 transition-colors" data-name="Furniture CTA" data-node-id="84:149">
-                                                <div class="font-normal leading-[0] not-italic relative shrink-0 text-[#1f1f1f] text-[13px] text-nowrap tracking-[0.13px]" data-node-id="84:150">
-                                                    <p class="leading-[1.6] whitespace-pre">How I Can Help</p>
-                                                </div>
-                                            </a>
-                                        </div>
-                                    </div>
-                                </div>
+                <!-- Right Image Grid -->
+                <div class="relative">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="space-y-4">
+                            <div class="rounded-2xl overflow-hidden shadow-xl float-animation">
+                                <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=400&h=300&fit=crop" 
+                                     alt="Modern Home" 
+                                     class="w-full h-full object-cover">
+                            </div>
+                            <div class="rounded-2xl overflow-hidden shadow-xl">
+                                <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400&h=200&fit=crop" 
+                                     alt="Living Room" 
+                                     class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                        <div class="space-y-4 pt-8">
+                            <div class="rounded-2xl overflow-hidden shadow-xl">
+                                <img src="https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?w=400&h=200&fit=crop" 
+                                     alt="Kitchen" 
+                                     class="w-full h-full object-cover">
+                            </div>
+                            <div class="rounded-2xl overflow-hidden shadow-xl float-animation" style="animation-delay: 3s;">
+                                <img src="https://images.unsplash.com/photo-1505691723518-36a5ac3965ae?w=400&h=300&fit=crop" 
+                                     alt="Bedroom" 
+                                     class="w-full h-full object-cover">
                             </div>
                         </div>
                     </div>
-                </div>
-                
-                <!-- About -->
-                <div class="box-border content-stretch flex gap-12 items-center justify-center px-[150px] py-[88px] relative shrink-0 w-full" data-name="About" data-node-id="84:151">
-                    <div class="basis-0 content-stretch flex flex-col gap-16 grow items-center justify-center min-h-px min-w-px relative shrink-0" data-name="Section" data-node-id="84:152">
-                        <div class="content-stretch flex flex-col gap-10 items-center justify-center relative shrink-0 w-full" data-name="Layout" data-node-id="84:153">
-                            <div class="content-stretch flex gap-16 items-start justify-center relative shrink-0 w-full" data-node-id="84:154">
-                                <div class="box-border content-stretch flex gap-12 items-start justify-start pl-[13px] pr-0 py-0 relative shadow-[72px_102px_35px_0px_rgba(0,0,0,0),46px_65px_32px_0px_rgba(0,0,0,0.01),26px_37px_27px_0px_rgba(0,0,0,0.05),12px_16px_20px_0px_rgba(0,0,0,0.09),3px_4px_11px_0px_rgba(0,0,0,0.1)] shrink-0" data-node-id="84:155">
-                                    <div class="absolute flex h-[505px] items-center justify-center left-0 top-0 w-64">
-                                        <div class="flex-none rotate-[180deg] scale-y-[-100%]">
-                                            <div class="bg-[#c6a77f] h-[505px] rounded-2xl w-64" data-name="Serge Headshot Background" data-node-id="84:156"></div>
-                                        </div>
-                                    </div>
-                                    <div class="box-border content-stretch flex flex-col items-start justify-center pb-0 pt-[13px] px-0 relative shrink-0 w-[255.711px]" data-name="Serge Card" data-node-id="84:157">
-                                        <div class="flex items-center justify-center relative shrink-0 w-full">
-                                            <div class="flex-none rotate-[180deg] scale-y-[-100%] w-full">
-                                                <div class="bg-[#dad4cc] content-stretch flex flex-col gap-[8.67px] h-[311px] items-center justify-end relative rounded-tl-[16px] rounded-tr-[16px] w-full" data-node-id="84:158">
-                                                    <div class="flex items-center justify-center relative shrink-0">
-                                                        <div class="flex-none rotate-[180deg] scale-y-[-100%]">
-                                                            <div class="bg-[-1.42%_0%] bg-no-repeat bg-[length:131.76%_100%] h-[292px] w-[222px]" data-name="Adobe Express - file 1" data-node-id="84:159" style="background-image: url('http://localhost:3845/assets/dd0482223fa38cd7dbb739385e455bf6279c88ea.png')"></div>
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="bg-[#fdfbf7] relative rounded-bl-[16px] rounded-br-[16px] shrink-0 w-full border-b border-l border-r border-[#dad4cc]" data-name="Serge Titles" data-node-id="84:160">
-                                            <div class="box-border content-stretch flex flex-col gap-[14.426px] items-start justify-start leading-[0] not-italic overflow-clip px-[14.426px] py-[19.836px] relative text-[#1f1f1f] w-full">
-                                                <div class="font-medium relative shrink-0 text-[25.01px] text-nowrap tracking-[-0.5002px]" data-node-id="84:161">
-                                                    <p class="leading-[1.15] whitespace-pre">Serge Ouditt</p>
-                                                </div>
-                                                <div class="font-normal leading-[1.5] min-w-full relative shrink-0 text-[14.426px]" data-node-id="84:162" style="width: min-content">
-                                                    <p class="mb-0">Realtor</p>
-                                                    <p class="mb-0">The Brick Sales Associate</p>
-                                                    <p class="mb-0">Ontario Mortgage Broker License</p>
-                                                    <p class="">Architectural Technology Advanced Diploma</p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="basis-0 content-stretch flex flex-col gap-6 grow items-start justify-start min-h-px min-w-px relative shrink-0" data-name="About Copy" data-node-id="84:163">
-                                    <div class="font-normal leading-[0] not-italic relative shrink-0 text-[#1f1f1f] text-[0px] tracking-[-0.98px] w-full" data-node-id="84:164">
-                                        <p class="font-medium leading-[1.15] mb-0 text-[49px]">Your Dream Home, Fully Furnished at a Discount</p>
-                                        <p class="leading-[1.15] mb-0 text-[25px]">&nbsp;</p>
-                                        <p class="leading-[1.3] mb-0 text-[25px] tracking-[-0.25px]">I'm Serge — a realtor, design advisor, and your partner in making your next home feel just right from day one.</p>
-                                        <p class="leading-[1.15] mb-0 text-[25px]">&nbsp;</p>
-                                        <p class="leading-[1.5] text-[16px]">With a background in architectural technology and mortgage lending, I bring a design-first, value-focused approach to real estate. I've helped clients furnish over $1M worth of homes through my work at The Brick — and I now pass that benefit on to you.</p>
-                                    </div>
-                                    <div class="bg-center bg-cover bg-no-repeat box-border content-stretch flex gap-2 items-center justify-center overflow-clip px-6 py-4 relative rounded-bl-[8px] rounded-br-[16px] rounded-tl-[16px] rounded-tr-[8px] shrink-0 w-full" data-node-id="84:165" style="background-image: url('http://localhost:3845/assets/09716589cc776f616da571804cad23621ac3aeda.png')">
-                                        <div class="basis-0 font-normal grow leading-[1.4] min-h-px min-w-px not-italic relative shrink-0 text-[#1f1f1f] text-[0px] text-[20px] tracking-[-0.1px]" data-node-id="84:166">
-                                            <p class="font-medium mb-0">Exclusive Offer</p>
-                                            <p class="">When you buy your home through me, I'll use a portion of my commission from The Brick to help you furnish it — making your space feel like home, without the extra cost.</p>
-                                        </div>
-                                    </div>
-                                    <div class="font-normal leading-[0] not-italic relative shrink-0 text-[#1f1f1f] text-[16px] w-full" data-node-id="84:167">
-                                        <p class="leading-[1.5]">I'm not just here for the transaction — I'm here to help you make confident, informed decisions with a realtor who listens. I'll support you every step of the way, bringing clear insights and honest advice about the Windsor-Essex market.</p>
-                                    </div>
-                                </div>
+                    
+                    <!-- Floating Card -->
+                    <div class="absolute -bottom-6 -left-6 bg-white rounded-xl p-4 shadow-2xl">
+                        <div class="flex items-center gap-3">
+                            <div class="w-12 h-12 bg-gradient-to-br from-[#c6a77f] to-[#a88965] rounded-full flex items-center justify-center">
+                                <span class="text-white font-bold">SO</span>
                             </div>
-                            <div class="content-stretch flex gap-6 items-start justify-start relative shrink-0" data-name="About CTA" data-node-id="84:168">
-                                <a href="contact.html" class="bg-[#c6a77f] hover:bg-[#b8986f] box-border content-stretch flex gap-2 items-center justify-center overflow-clip px-6 py-4 relative rounded-[9999px] shrink-0 transition-colors" data-node-id="84:169">
-                                    <div class="font-normal leading-[0] not-italic relative shrink-0 text-[#1f1f1f] text-[13px] text-nowrap tracking-[0.13px]" data-node-id="84:170">
-                                        <p class="leading-[1.6] whitespace-pre">Book a Free Consultation</p>
-                                    </div>
-                                </a>
-                                <a href="about.html" class="bg-[#dad4cc] hover:bg-[#c6c0b4] box-border content-stretch flex gap-2 items-center justify-center overflow-clip px-6 py-4 relative rounded-[9999px] shrink-0 transition-colors" data-node-id="84:171">
-                                    <div class="font-normal leading-[0] not-italic relative shrink-0 text-[#1f1f1f] text-[13px] text-nowrap tracking-[0.13px]" data-node-id="84:172">
-                                        <p class="leading-[1.6] whitespace-pre">Learn More About Serge</p>
-                                    </div>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Testimonials -->
-                <div class="box-border content-stretch flex gap-12 items-center justify-center px-[150px] py-[88px] relative shrink-0 w-full" data-name="Testimonials" data-node-id="84:173">
-                    <div class="basis-0 box-border content-stretch flex flex-col gap-8 grow items-center justify-center min-h-px min-w-px px-[90px] py-0 relative rounded-2xl shrink-0" data-name="Section" data-node-id="84:174">
-                        <div class="font-normal italic leading-[0] min-w-full relative shrink-0 text-[#1f1f1f] text-[31px] text-center tracking-[-0.31px]" data-node-id="84:175" style="width: min-content">
-                            <p class="leading-[1.25]"> Serge helped me design my entire living room from scratch — and stayed under budget. He didn't just sell furniture, he made the whole space come together.</p>
-                        </div>
-                        <div class="content-stretch flex flex-col gap-4 items-center justify-start relative shrink-0" data-name="Profile" data-node-id="84:176">
-                            <div class="content-stretch flex flex-col gap-4 items-center justify-start relative shrink-0" data-node-id="84:177">
-                                <div class="content-stretch flex flex-col gap-8 items-center justify-center relative shrink-0" data-node-id="84:178">
-                                    <div class="content-stretch flex flex-col items-start justify-center relative rounded-[2936.97px] shrink-0 size-[73.432px]" data-node-id="84:179">
-                                        <div class="basis-0 flex grow items-center justify-center min-h-px min-w-px relative shrink-0 w-full">
-                                            <div class="flex-none rotate-[180deg] scale-y-[-100%] size-full">
-                                                <div class="content-stretch flex flex-col gap-[29.833px] items-start justify-center relative rounded-[2936.97px] size-full" data-node-id="84:180">
-                                                    <div class="basis-0 flex grow items-center justify-center min-h-px min-w-px relative shrink-0 w-full">
-                                                        <div class="flex-none rotate-[180deg] scale-y-[-100%] size-full">
-                                                            <div class="bg-center bg-cover bg-no-repeat relative rounded-[2936.97px] size-full border-[0.587px] border-[#dad4cc] border-solid" data-name="image 80" data-node-id="84:181" style="background-image: url('http://localhost:3845/assets/1af2086220affecd5f498aeca93f64918a91bf86.png')"></div>
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="content-stretch flex flex-col gap-2 items-center justify-start relative shrink-0" data-node-id="84:182">
-                                    <div class="content-stretch flex flex-col gap-4 items-start justify-start relative shrink-0" data-node-id="84:183">
-                                        <div class="font-normal leading-[0] not-italic relative shrink-0 text-[#1f1f1f] text-[20px] text-nowrap tracking-[-0.1px]" data-node-id="84:184">
-                                            <p class="leading-[1.4] whitespace-pre">Alyssa Poisson</p>
-                                        </div>
-                                    </div>
-                                    <div class="content-stretch flex flex-col gap-4 items-start justify-start relative shrink-0" data-node-id="84:185">
-                                        <div class="font-normal leading-[0] not-italic relative shrink-0 text-[#1f1f1f] text-[16px] text-nowrap" data-node-id="84:186">
-                                            <p class="leading-[1.5] whitespace-pre">Windsor, Ontario</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="content-stretch flex gap-[6.017px] items-start justify-start relative shrink-0" data-node-id="84:187">
-                                <div class="content-stretch flex gap-[6.823px] items-start justify-start relative shrink-0 w-[25.587px]" data-node-id="84:188">
-                                    <div class="bg-[49.46%_45.48%] bg-no-repeat bg-[length:132.94%_142.86%] shrink-0 size-[25.587px]" data-name="image 96" data-node-id="84:189" style="background-image: url('http://localhost:3845/assets/d615b1584ae1277247c003af197e730057be9450.png')"></div>
-                                </div>
-                                <div class="content-stretch flex gap-[6.823px] items-start justify-start relative shrink-0" data-node-id="84:190">
-                                    <div class="bg-[49.46%_45.48%] bg-no-repeat bg-[length:132.94%_142.86%] shrink-0 size-[25.587px]" data-name="image 96" data-node-id="84:191" style="background-image: url('http://localhost:3845/assets/d615b1584ae1277247c003af197e730057be9450.png')"></div>
-                                </div>
-                                <div class="content-stretch flex gap-[6.823px] items-start justify-start relative shrink-0" data-node-id="84:192">
-                                    <div class="bg-[49.46%_45.48%] bg-no-repeat bg-[length:132.94%_142.86%] shrink-0 size-[25.587px]" data-name="image 96" data-node-id="84:193" style="background-image: url('http://localhost:3845/assets/d615b1584ae1277247c003af197e730057be9450.png')"></div>
-                                </div>
-                                <div class="content-stretch flex gap-[6.823px] items-start justify-start relative shrink-0" data-node-id="84:194">
-                                    <div class="bg-[49.46%_45.48%] bg-no-repeat bg-[length:132.94%_142.86%] shrink-0 size-[25.587px]" data-name="image 96" data-node-id="84:195" style="background-image: url('http://localhost:3845/assets/d615b1584ae1277247c003af197e730057be9450.png')"></div>
-                                </div>
-                                <div class="content-stretch flex gap-[6.823px] items-start justify-start relative shrink-0" data-node-id="84:196">
-                                    <div class="bg-[49.46%_45.48%] bg-no-repeat bg-[length:132.94%_142.86%] shrink-0 size-[25.587px]" data-name="image 96" data-node-id="84:197" style="background-image: url('http://localhost:3845/assets/d615b1584ae1277247c003af197e730057be9450.png')"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="content-stretch flex gap-4 items-start justify-start relative shrink-0" data-name="Pagination Dots" data-node-id="84:198">
-                            <div class="relative shrink-0 size-[13.684px]" data-node-id="84:199">
-                                <img alt="" class="block max-w-none size-full" src="http://localhost:3845/assets/fadb7b5937157cf7b5913351140b52e3a9a0970e.svg" />
-                            </div>
-                            <div class="relative shrink-0 size-[13.684px]" data-node-id="84:201">
-                                <img alt="" class="block max-w-none size-full" src="http://localhost:3845/assets/88e296b8bfbb02b01246d7b47a8164cf199c89fc.svg" />
-                            </div>
-                            <div class="relative shrink-0 size-[13.684px]" data-node-id="84:203">
-                                <img alt="" class="block max-w-none size-full" src="http://localhost:3845/assets/88e296b8bfbb02b01246d7b47a8164cf199c89fc.svg" />
-                            </div>
-                        </div>
-                        <div class="content-stretch flex gap-8 items-start justify-start relative shrink-0" data-node-id="87:33">
-                            <a href="contact.html" class="bg-[#c6a77f] hover:bg-[#b8986f] box-border content-stretch flex gap-2 items-center justify-center overflow-clip px-6 py-4 relative rounded-[9999px] shrink-0 transition-colors" data-name="Testimonial CTA" data-node-id="84:205">
-                                <div class="font-normal leading-[0] not-italic relative shrink-0 text-[#1f1f1f] text-[13px] text-nowrap tracking-[0.13px]" data-node-id="84:206">
-                                    <p class="leading-[1.6] whitespace-pre">Get Started Today</p>
-                                </div>
-                            </a>
-                            <a href="testimonials.html" class="bg-[#c6a77f] hover:bg-[#b8986f] box-border content-stretch flex gap-2 items-center justify-center overflow-clip px-6 py-4 relative rounded-[9999px] shrink-0 transition-colors" data-name="Testimonial CTA" data-node-id="87:31">
-                                <div class="font-normal leading-[0] not-italic relative shrink-0 text-[#1f1f1f] text-[13px] text-nowrap tracking-[0.13px]" data-node-id="87:32">
-                                    <p class="leading-[1.6] whitespace-pre">See more testimonials</p>
-                                </div>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="absolute bg-center bg-cover bg-no-repeat left-[212px] size-[34px] top-[85.05px]" data-name="Quote Icon" data-node-id="84:207" style="background-image: url('http://localhost:3845/assets/8ab2dceb64aaf50719d2106ac893bb0e2c6b6b54.png')"></div>
-                </div>
-                
-                <!-- Footer -->
-                <div class="content-stretch flex flex-col gap-[50px] items-center justify-start relative shrink-0 w-full border border-[#000000]" data-name="Footer" data-node-id="84:208">
-                    <div class="bg-[#ebe8de] box-border content-stretch flex flex-col gap-2 items-start justify-center px-[150px] py-12 relative shrink-0 w-full" data-name="Section" data-node-id="84:209">
-                        <div class="content-stretch flex flex-col gap-10 items-start justify-start relative rounded-lg shrink-0 w-full" data-name="Layout" data-node-id="84:210">
-                            <div class="content-stretch flex items-start justify-between relative shrink-0 w-full" data-name="Link Group" data-node-id="84:211">
-                                <div class="content-stretch flex flex-col items-start justify-between relative self-stretch shrink-0" data-name="Nav Links" data-node-id="84:212">
-                                    <div class="content-stretch flex gap-2 items-center justify-center relative shrink-0" data-node-id="84:213">
-                                        <div class="bg-center bg-cover bg-no-repeat shrink-0 size-[65px]" data-name="g2 1" data-node-id="84:214" style="background-image: url('http://localhost:3845/assets/7ebb7b93933ebb384475def95a3523e5e239ea1b.png')"></div>
-                                        <div class="font-medium leading-[0] not-italic relative shrink-0 text-[#000000] text-[20px] text-nowrap tracking-[-0.1px]" data-node-id="84:215">
-                                            <p class="leading-[1.4] whitespace-pre">Serge Ouditt</p>
-                                        </div>
-                                    </div>
-                                    <div class="content-stretch flex font-normal gap-8 items-center justify-start leading-[0] not-italic relative shrink-0 text-[#000000] text-[16px] text-nowrap" data-name="Navbar" data-node-id="84:216">
-                                        <a href="index.html" class="relative shrink-0 hover:text-[#c6a77f] transition-colors" data-node-id="84:217">
-                                            <p class="leading-[1.5] text-nowrap whitespace-pre">Home</p>
-                                        </a>
-                                        <a href="portfolio.html" class="relative shrink-0 hover:text-[#c6a77f] transition-colors" data-node-id="84:218">
-                                            <p class="leading-[1.5] text-nowrap whitespace-pre">Portfolio</p>
-                                        </a>
-                                        <a href="about.html" class="relative shrink-0 hover:text-[#c6a77f] transition-colors" data-node-id="84:219">
-                                            <p class="leading-[1.5] text-nowrap whitespace-pre">About</p>
-                                        </a>
-                                        <a href="contact.html" class="relative shrink-0 hover:text-[#c6a77f] transition-colors" data-node-id="84:220">
-                                            <p class="leading-[1.5] text-nowrap whitespace-pre">Contact</p>
-                                        </a>
-                                        <a href="market-insights.html" class="relative shrink-0 hover:text-[#c6a77f] transition-colors" data-node-id="84:221">
-                                            <p class="leading-[1.5] text-nowrap whitespace-pre">Market Insights</p>
-                                        </a>
-                                    </div>
-                                </div>
-                                <div class="content-stretch flex flex-col gap-4 items-start justify-start relative shrink-0" data-name="CTA" data-node-id="84:222">
-                                    <div class="font-normal leading-[0] not-italic relative shrink-0 text-[#000000] text-[25px] text-nowrap tracking-[-0.25px]" data-node-id="84:223">
-                                        <p class="leading-[1.3] whitespace-pre">Let's bring your space to life</p>
-                                    </div>
-                                    <a href="contact.html" class="bg-[#c6a77f] hover:bg-[#b8986f] box-border content-stretch flex gap-2 items-center justify-center overflow-clip px-6 py-4 relative rounded-[9999px] shrink-0 transition-colors" data-name="Footer CTA Button" data-node-id="84:224">
-                                        <div class="font-normal leading-[0] not-italic relative shrink-0 text-[#1f1f1f] text-[13px] text-nowrap tracking-[0.13px]" data-node-id="84:225">
-                                            <p class="leading-[1.6] whitespace-pre">Get in touch</p>
-                                        </div>
-                                    </a>
-                                </div>
-                            </div>
-                            <div class="content-stretch flex flex-col gap-4 items-start justify-start relative shrink-0 w-full" data-node-id="84:226">
-                                <div class="h-0 relative shrink-0 w-[1140px]" data-node-id="84:227">
-                                    <div class="absolute bottom-0 left-0 right-0 top-[-1px]">
-                                        <img alt="" class="block max-w-none size-full" src="http://localhost:3845/assets/3abdae7f017830a8bc0eab07f2378c942cfbb467.svg" />
-                                    </div>
-                                </div>
-                                <div class="content-stretch flex items-center justify-between relative shrink-0 w-full" data-name="Copyright Notice" data-node-id="84:228">
-                                    <div class="font-normal leading-[0] not-italic relative shrink-0 text-[#6b6b6b] text-[13px] text-nowrap tracking-[0.13px]" data-node-id="84:229">
-                                        <p class="leading-[1.6] whitespace-pre">© Serge Ouditt. All rights reserved. | Powered by Genie Digital Solutions 2025</p>
-                                    </div>
-                                    <div class="content-stretch flex gap-2 items-center justify-center relative shrink-0" data-name="Social Icons" data-node-id="84:230">
-                                        <div class="bg-center bg-cover bg-no-repeat shrink-0 size-12" data-name="image 85" data-node-id="84:231" style="background-image: url('http://localhost:3845/assets/33f315e63e32241354f56d3a0815fec49ea41487.png')"></div>
-                                        <div class="content-stretch flex gap-2 items-start justify-start relative shrink-0" data-node-id="84:232">
-                                            <div class="bg-center bg-cover bg-no-repeat shrink-0 size-11" data-name="image 86" data-node-id="84:233" style="background-image: url('http://localhost:3845/assets/ca7ca72d4043502b9aff8eb54c52d6fcbc7feef5.png')"></div>
-                                        </div>
-                                    </div>
-                                </div>
+                            <div>
+                                <p class="font-semibold text-[#1f1f1f]">Serge Ouditt</p>
+                                <p class="text-xs text-[#6b6b6b]">RE/MAX Preferred</p>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-            <div aria-hidden="true" class="absolute border-[#000000] border-[3px] border-solid inset-0 pointer-events-none"></div>
         </div>
-    </div>
+    </section>
+
+    <!-- Stats Section with Animation -->
+    <section class="py-20 bg-white">
+        <div class="container-responsive">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="stat-card animate-on-scroll">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Properties Sold</div>
+                </div>
+                <div class="stat-card animate-on-scroll" style="animation-delay: 0.1s;">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">Client Satisfaction</div>
+                </div>
+                <div class="stat-card animate-on-scroll" style="animation-delay: 0.2s;">
+                    <div class="stat-number">$1M+</div>
+                    <div class="stat-label">Furniture Sales</div>
+                </div>
+                <div class="stat-card animate-on-scroll" style="animation-delay: 0.3s;">
+                    <div class="stat-number">10+</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Unique Value Proposition -->
+    <section class="py-20">
+        <div class="container-responsive">
+            <div class="text-center mb-12 animate-on-scroll">
+                <h2 class="heading-section text-[#1f1f1f] mb-4">The Brick Bundle Advantage</h2>
+                <p class="text-lead max-w-3xl mx-auto">
+                    When you buy a home with me, I'll help furnish it using part of my commission. 
+                    It's my unique way of helping you create your dream space from day one.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card animate-on-scroll">
+                    <div class="w-16 h-16 bg-[#c6a77f]/10 rounded-full flex items-center justify-center mb-4">
+                        <svg class="w-8 h-8 text-[#c6a77f]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3 text-[#1f1f1f]">Find Your Home</h3>
+                    <p class="text-[#6b6b6b]">
+                        Expert guidance through Windsor's real estate market with personalized property matching and negotiation support.
+                    </p>
+                </div>
+                
+                <div class="card animate-on-scroll" style="animation-delay: 0.1s;">
+                    <div class="w-16 h-16 bg-[#c6a77f]/10 rounded-full flex items-center justify-center mb-4">
+                        <svg class="w-8 h-8 text-[#c6a77f]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3 text-[#1f1f1f]">Furnish It Right</h3>
+                    <p class="text-[#6b6b6b]">
+                        Professional furniture selection from The Brick with exclusive discounts and design expertise included.
+                    </p>
+                </div>
+                
+                <div class="card animate-on-scroll" style="animation-delay: 0.2s;">
+                    <div class="w-16 h-16 bg-[#c6a77f]/10 rounded-full flex items-center justify-center mb-4">
+                        <svg class="w-8 h-8 text-[#c6a77f]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3 text-[#1f1f1f]">Move In Ready</h3>
+                    <p class="text-[#6b6b6b]">
+                        Seamless transition with furniture delivery coordinated with your move-in date for immediate comfort.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Properties -->
+    <section class="py-20 bg-white">
+        <div class="container-responsive">
+            <div class="flex justify-between items-end mb-12">
+                <div class="animate-on-scroll">
+                    <h2 class="heading-section text-[#1f1f1f] mb-2">Featured Properties</h2>
+                    <p class="text-[#6b6b6b]">Handpicked homes ready for your personal touch</p>
+                </div>
+                <a href="portfolio.html" class="btn btn-secondary hidden md:flex">
+                    View All Properties
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                    </svg>
+                </a>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8" id="properties-grid">
+                <!-- Properties will be inserted here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20">
+        <div class="container-responsive">
+            <div class="text-center mb-12 animate-on-scroll">
+                <h2 class="heading-section text-[#1f1f1f] mb-4">What Clients Say</h2>
+                <p class="text-lead max-w-3xl mx-auto">
+                    Real stories from real people who found their dream homes with my help
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8" id="testimonials-grid">
+                <!-- Testimonials will be inserted here by JavaScript -->
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="testimonials.html" class="btn btn-secondary">
+                    Read More Reviews
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-br from-[#c6a77f] to-[#a88965] text-white">
+        <div class="container-responsive text-center">
+            <h2 class="heading-section mb-4">Ready to Find Your Dream Home?</h2>
+            <p class="text-xl mb-8 opacity-95 max-w-2xl mx-auto">
+                Let's work together to find the perfect property and make it truly yours with beautiful furnishings.
+            </p>
+            <div class="flex flex-wrap gap-4 justify-center">
+                <a href="contact.html" class="btn bg-white text-[#c6a77f] hover:bg-gray-100">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                    </svg>
+                    Schedule Consultation
+                </a>
+                <a href="tel:+15149618981" class="btn border-2 border-white bg-transparent hover:bg-white/10">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                    </svg>
+                    Call Now: (514) 961-8981
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Footer -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Load Components -->
+    <script src="components-enhanced.js"></script>
+    
+    <!-- Page-specific JavaScript -->
+    <script>
+        // Sample property data
+        const properties = [
+            {
+                title: "Modern Family Home",
+                address: "123 Riverside Dr, Windsor",
+                image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=400&h=300&fit=crop",
+                beds: 4,
+                baths: 3,
+                sqft: "2,500",
+                price: "$650,000",
+                badge: "New Listing"
+            },
+            {
+                title: "Downtown Condo",
+                address: "456 Main St, Windsor",
+                image: "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=400&h=300&fit=crop",
+                beds: 2,
+                baths: 2,
+                sqft: "1,200",
+                price: "$425,000",
+                badge: "Open House"
+            },
+            {
+                title: "Waterfront Estate",
+                address: "789 Lakeshore Rd, Windsor",
+                image: "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=400&h=300&fit=crop",
+                beds: 5,
+                baths: 4,
+                sqft: "4,000",
+                price: "$1,250,000",
+                badge: "Luxury"
+            }
+        ];
+
+        // Sample testimonial data
+        const testimonials = [
+            {
+                name: "Sarah Johnson",
+                role: "First-time Homebuyer",
+                quote: "Serge made our first home purchase seamless. His furniture expertise was a huge bonus - we moved into a fully furnished, beautiful home!",
+                rating: 5,
+                initials: "SJ"
+            },
+            {
+                name: "Michael Chen",
+                role: "Property Investor",
+                quote: "Working with Serge has been fantastic. His market knowledge and unique furniture partnership saved us thousands on staging costs.",
+                rating: 5,
+                initials: "MC"
+            },
+            {
+                name: "Emily Rodriguez",
+                role: "Growing Family",
+                quote: "We needed more space and Serge found us the perfect home. The furniture bundle made moving so much easier with two young kids!",
+                rating: 5,
+                initials: "ER"
+            }
+        ];
+
+        // Populate properties
+        const propertiesGrid = document.getElementById('properties-grid');
+        if (propertiesGrid && window.EnhancedComponents) {
+            properties.forEach(property => {
+                const div = document.createElement('div');
+                div.innerHTML = window.EnhancedComponents.createPropertyCard(property);
+                propertiesGrid.appendChild(div.firstElementChild);
+            });
+        }
+
+        // Populate testimonials
+        const testimonialsGrid = document.getElementById('testimonials-grid');
+        if (testimonialsGrid && window.EnhancedComponents) {
+            testimonials.forEach(testimonial => {
+                const div = document.createElement('div');
+                div.innerHTML = window.EnhancedComponents.createTestimonialCard(testimonial);
+                testimonialsGrid.appendChild(div.firstElementChild);
+            });
+        }
+
+        // Add scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '0';
+                    entry.target.style.transform = 'translateY(20px)';
+                    setTimeout(() => {
+                        entry.target.style.transition = 'all 0.6s ease';
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }, 100);
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
 </body>
 </html>

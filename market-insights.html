@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Market Insights - Serge Ouditt</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .stat-card {
+            transition: transform 0.3s ease;
+        }
+        .stat-card:hover {
+            transform: translateY(-4px);
+        }
+        .price-bar {
+            transition: all 0.3s ease;
+        }
+        .price-bar:hover {
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body class="bg-[#fdfbf7]">
+    <div class="page-wrapper">
+        <div class="page-container">
+            <div class="page-content">
+                
+                <!-- Header Component Placeholder -->
+                <div id="header-placeholder" data-current-page="market-insights"></div>
+
+                <!-- Hero Section -->
+                <section class="px-[150px] py-[60px]">
+                    <h1 class="text-[2.5rem] font-semibold mb-4 text-[#1f1f1f]">Windsor Market Insights</h1>
+                    <p class="text-[#666] text-[1.1rem] mb-8 leading-[1.8] max-w-[900px]">
+                        Get the latest real estate market trends and data to guide buying decisions in the Windsor area. 
+                        Updated monthly with the most current market indicators.
+                    </p>
+                    <div class="inline-flex items-center gap-2 bg-[#f0f4f8] px-4 py-2 rounded-full text-sm text-[#666] mb-12">
+                        <span>📍</span>
+                        <span>Windsor, Ontario</span>
+                    </div>
+
+                    <!-- Market Overview Stats -->
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+                        <div class="stat-card bg-white p-6 rounded-xl shadow-sm border border-[#e5e7eb]">
+                            <div class="text-[#999] text-sm mb-2">Average Days on Market</div>
+                            <div class="text-[2.5rem] font-bold text-[#1f1f1f] mb-1">42</div>
+                            <div class="text-[#666] text-sm mb-3">Days on Market</div>
+                            <span class="inline-flex items-center gap-1 text-sm text-green-600 bg-green-50 px-3 py-1 rounded-full">
+                                <span>↓</span> 12% from last month
+                            </span>
+                        </div>
+                        <div class="stat-card bg-white p-6 rounded-xl shadow-sm border border-[#e5e7eb]">
+                            <div class="text-[#999] text-sm mb-2">New Listings</div>
+                            <div class="text-[2.5rem] font-bold text-[#1f1f1f] mb-1">38</div>
+                            <div class="text-[#666] text-sm mb-3">New Listings</div>
+                            <span class="inline-flex items-center gap-1 text-sm text-green-600 bg-green-50 px-3 py-1 rounded-full">
+                                <span>↑</span> 8% from last month
+                            </span>
+                        </div>
+                        <div class="stat-card bg-white p-6 rounded-xl shadow-sm border border-[#e5e7eb]">
+                            <div class="text-[#999] text-sm mb-2">Average Sale Price</div>
+                            <div class="text-[2.5rem] font-bold text-[#1f1f1f] mb-1">$425,000</div>
+                            <div class="text-[#666] text-sm mb-3">Last Month</div>
+                            <span class="inline-flex items-center gap-1 text-sm text-red-600 bg-red-50 px-3 py-1 rounded-full">
+                                <span>↓</span> 3% from last year
+                            </span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Price Distribution Chart -->
+                <section class="px-[150px] py-[40px] bg-white">
+                    <div class="max-w-[1200px] mx-auto">
+                        <h2 class="text-[1.8rem] font-semibold mb-8 text-[#1f1f1f]">Price Distribution (Based on Sale)</h2>
+                        <div class="bg-[#f8f9fa] p-8 rounded-xl">
+                            <div class="flex items-end justify-between h-[250px] mb-4">
+                                <div class="price-bar flex-1 mx-2 bg-gradient-to-t from-[#667eea] to-[#764ba2] rounded-t" style="height: 40%">
+                                    <div class="text-center mt-2 pt-2 text-sm text-[#666]">15%</div>
+                                </div>
+                                <div class="price-bar flex-1 mx-2 bg-gradient-to-t from-[#667eea] to-[#764ba2] rounded-t" style="height: 60%">
+                                    <div class="text-center mt-2 pt-2 text-sm text-[#666]">25%</div>
+                                </div>
+                                <div class="price-bar flex-1 mx-2 bg-gradient-to-t from-[#667eea] to-[#764ba2] rounded-t" style="height: 85%">
+                                    <div class="text-center mt-2 pt-2 text-sm text-[#666]">35%</div>
+                                </div>
+                                <div class="price-bar flex-1 mx-2 bg-gradient-to-t from-[#667eea] to-[#764ba2] rounded-t" style="height: 70%">
+                                    <div class="text-center mt-2 pt-2 text-sm text-[#666]">28%</div>
+                                </div>
+                                <div class="price-bar flex-1 mx-2 bg-gradient-to-t from-[#667eea] to-[#764ba2] rounded-t" style="height: 45%">
+                                    <div class="text-center mt-2 pt-2 text-sm text-[#666]">18%</div>
+                                </div>
+                                <div class="price-bar flex-1 mx-2 bg-gradient-to-t from-[#ff6b6b] to-[#ff8787] rounded-t" style="height: 25%">
+                                    <div class="text-center mt-2 pt-2 text-sm text-[#666]">10%</div>
+                                </div>
+                            </div>
+                            <div class="flex justify-between text-sm text-[#666] px-2">
+                                <span>$0-200K</span>
+                                <span>$200-400K</span>
+                                <span>$400-600K</span>
+                                <span>$600-800K</span>
+                                <span>$800K-1M</span>
+                                <span>$1M+</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Market Analysis Cards -->
+                <section class="px-[150px] py-[60px]">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div class="bg-white p-8 rounded-xl shadow-sm border border-[#e5e7eb]">
+                            <h3 class="text-[1.3rem] font-semibold mb-4 text-[#1f1f1f]">Market Report</h3>
+                            <p class="text-[#666] leading-[1.8]">
+                                Windsor's real estate market has shown steady growth throughout the second half of 2024. 
+                                The average home price continues to rise at a sustainable pace, with strong demand from 
+                                both local buyers and investors. The market remains balanced with healthy inventory levels 
+                                and reasonable days on market, creating favorable conditions for both buyers and sellers.
+                            </p>
+                        </div>
+                        <div class="bg-white p-8 rounded-xl shadow-sm border border-[#e5e7eb]">
+                            <h3 class="text-[1.3rem] font-semibold mb-4 text-[#1f1f1f]">Price Trends</h3>
+                            <p class="text-[#666] leading-[1.8]">
+                                Year-over-year price growth of 5.2% indicates a stable market. The mid-range segment 
+                                ($400K-$600K) shows the strongest activity, accounting for 35% of all transactions. 
+                                Luxury properties above $1M are seeing increased interest, particularly in waterfront areas. 
+                                Entry-level homes under $400K remain competitive with multiple offers common.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Neighborhood Analysis -->
+                <section class="px-[150px] py-[60px] bg-[#f8f9fa]">
+                    <div class="max-w-[1200px] mx-auto text-center">
+                        <h2 class="text-[1.8rem] font-semibold mb-4 text-[#1f1f1f]">Neighborhood Analysis</h2>
+                        <p class="text-[#666] mb-8">Distribution of listings across Windsor neighborhoods</p>
+                        
+                        <!-- Donut Chart Placeholder -->
+                        <div class="flex justify-center mb-8">
+                            <div class="relative w-[200px] h-[200px]">
+                                <svg class="w-full h-full transform -rotate-90">
+                                    <circle cx="100" cy="100" r="80" fill="none" stroke="#e5e7eb" stroke-width="30"/>
+                                    <circle cx="100" cy="100" r="80" fill="none" stroke="#667eea" stroke-width="30" 
+                                            stroke-dasharray="125 377" stroke-dashoffset="0"/>
+                                    <circle cx="100" cy="100" r="80" fill="none" stroke="#764ba2" stroke-width="30" 
+                                            stroke-dasharray="100 402" stroke-dashoffset="-125"/>
+                                    <circle cx="100" cy="100" r="80" fill="none" stroke="#ff6b6b" stroke-width="30" 
+                                            stroke-dasharray="75 427" stroke-dashoffset="-225"/>
+                                    <circle cx="100" cy="100" r="80" fill="none" stroke="#10b981" stroke-width="30" 
+                                            stroke-dasharray="100 402" stroke-dashoffset="-300"/>
+                                    <circle cx="100" cy="100" r="80" fill="none" stroke="#f59e0b" stroke-width="30" 
+                                            stroke-dasharray="102 400" stroke-dashoffset="-400"/>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <!-- Legend -->
+                        <div class="flex flex-wrap justify-center gap-6">
+                            <div class="flex items-center gap-2">
+                                <div class="w-3 h-3 bg-[#667eea] rounded"></div>
+                                <span class="text-sm text-[#666]">Walkerville 25%</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <div class="w-3 h-3 bg-[#764ba2] rounded"></div>
+                                <span class="text-sm text-[#666]">South Windsor 20%</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <div class="w-3 h-3 bg-[#ff6b6b] rounded"></div>
+                                <span class="text-sm text-[#666]">Forest Glade 15%</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <div class="w-3 h-3 bg-[#10b981] rounded"></div>
+                                <span class="text-sm text-[#666]">Riverside 20%</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <div class="w-3 h-3 bg-[#f59e0b] rounded"></div>
+                                <span class="text-sm text-[#666]">Downtown 20%</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Monthly Price Trends -->
+                <section class="px-[150px] py-[60px]">
+                    <div class="max-w-[1200px] mx-auto text-center">
+                        <h2 class="text-[1.8rem] font-semibold mb-4 text-[#1f1f1f]">Monthly Price Trends</h2>
+                        <p class="text-[#666] mb-8">Average sale price over the last 6 months</p>
+                        
+                        <div class="flex justify-center gap-4 mb-8">
+                            <div class="w-12 h-12 bg-[#667eea] rounded flex items-center justify-center text-white font-semibold">J</div>
+                            <div class="w-12 h-12 bg-[#667eea] rounded flex items-center justify-center text-white font-semibold">F</div>
+                            <div class="w-12 h-12 bg-[#667eea] rounded flex items-center justify-center text-white font-semibold">M</div>
+                            <div class="w-12 h-12 bg-[#667eea] rounded flex items-center justify-center text-white font-semibold">A</div>
+                            <div class="w-12 h-12 bg-[#667eea] rounded flex items-center justify-center text-white font-semibold">M</div>
+                            <div class="w-12 h-12 bg-[#ff6b6b] rounded flex items-center justify-center text-white font-semibold">J</div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Market Commentary -->
+                <section class="px-[150px] py-[60px] bg-[#f8f9fa]">
+                    <div class="max-w-[1200px] mx-auto">
+                        <h2 class="text-[1.8rem] font-semibold mb-8 text-[#1f1f1f]">Market Commentary</h2>
+                        
+                        <div class="bg-white p-8 rounded-xl shadow-sm flex gap-8 items-center">
+                            <div class="w-[400px] h-[250px] bg-gradient-to-br from-[#667eea] to-[#764ba2] rounded-lg flex items-center justify-center cursor-pointer group">
+                                <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
+                                    <svg class="w-6 h-6 text-[#667eea] ml-1" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84z"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="text-[1.3rem] font-semibold mb-4 text-[#1f1f1f]">June 2024 Windsor Market Update</h3>
+                                <p class="text-[#666] leading-[1.8] mb-6">
+                                    "The Windsor real estate market continues to show resilience with steady buyer demand 
+                                    and improving inventory levels. First-time buyers are finding more opportunities as 
+                                    interest rates stabilize, while the luxury segment sees renewed activity. The upcoming 
+                                    summer months are expected to bring increased listings, providing buyers with more choices 
+                                    and maintaining balanced market conditions."
+                                </p>
+                                <div class="flex items-center gap-4">
+                                    <div class="w-12 h-12 bg-[#667eea] rounded-full"></div>
+                                    <div>
+                                        <div class="font-semibold text-[#1f1f1f]">Serge Ouditt</div>
+                                        <div class="text-sm text-[#666]">Windsor Real Estate Expert</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- CTA Section -->
+                <section class="px-[150px] py-[80px] bg-gradient-to-r from-[#667eea] to-[#764ba2] text-white text-center">
+                    <h2 class="text-[2rem] font-semibold mb-4">How Can This Data Work for You?</h2>
+                    <p class="text-[1.1rem] mb-8 opacity-95 max-w-[700px] mx-auto">
+                        Get personalized market insights and expert guidance tailored to your specific needs. 
+                        Whether buying, selling, or investing, make informed decisions with comprehensive market data.
+                    </p>
+                    <a href="contact.html" class="inline-block bg-[#ff6b6b] hover:bg-[#ff5252] text-white px-8 py-4 rounded-full font-semibold transition-colors">
+                        Schedule a Consultation
+                    </a>
+                </section>
+
+                <!-- Footer Component Placeholder -->
+                <div id="footer-placeholder"></div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Load the components script -->
+    <script src="components.js"></script>
+</body>
+</html>

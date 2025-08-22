@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Serge Ouditt</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* All old styles commented out to prevent conflicts
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 150px;
+        }
+
+        /* Header */
+        header {
+            background-color: #ffffff;
+            border-bottom: 1px solid #e5e5e5;
+            box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.05);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 0;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .logo-icon {
+            width: 28px;
+            height: 28px;
+            background-color: #0054a4;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+        }
+
+        .logo-text {
+            font-size: 16px;
+            font-weight: 500;
+            color: #1f1f1f;
+        }
+
+        .business-icons {
+            display: flex;
+            gap: 8px;
+        }
+
+        .business-icon {
+            height: 24px;
+        }
+
+        nav {
+            display: flex;
+            gap: 24px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #1f1f1f;
+            font-size: 16px;
+        }
+
+        nav a.active {
+            color: #0043fe;
+            text-decoration: underline;
+        }
+
+        .cta-button {
+            background-color: #c6a77f;
+            color: #1f1f1f;
+            padding: 8px 16px;
+            border-radius: 9999px;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background-color: #fdfbf7;
+            padding: 88px 0;
+        }
+
+        .hero-content {
+            display: flex;
+            gap: 48px;
+            align-items: center;
+        }
+
+        .hero-text {
+            flex: 1;
+        }
+
+        .hero-text h1 {
+            font-size: 30.6px;
+            font-weight: bold;
+            color: #1f1f1f;
+            margin-bottom: 16px;
+        }
+
+        .hero-text p {
+            font-size: 17px;
+            color: #4b5563;
+            line-height: 32px;
+            margin-bottom: 24px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+        }
+
+        .btn-primary {
+            background-color: #0054a4;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.05);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: #374151;
+            padding: 10px 20px;
+            border-radius: 8px;
+            border: 1px solid #d1d5db;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .hero-image {
+            position: relative;
+            width: 496px;
+        }
+
+        .hero-image img {
+            width: 100%;
+            border-radius: 6.8px;
+            box-shadow: 0px 3.4px 5.1px -3.4px rgba(0, 0, 0, 0.1);
+        }
+
+        .remax-card {
+            position: absolute;
+            bottom: -20px;
+            right: -20px;
+            background-color: white;
+            padding: 14px;
+            border-radius: 6.8px;
+            border: 0.85px solid #f3f4f6;
+            box-shadow: 0px 3.4px 5.1px -3.4px rgba(0, 0, 0, 0.1);
+        }
+
+        .remax-card .brand {
+            font-size: 10px;
+            font-weight: 500;
+            color: #1f1f1f;
+            margin-bottom: 4px;
+        }
+
+        .remax-card .company {
+            font-size: 17px;
+            font-weight: bold;
+            color: #0054a4;
+            line-height: 1.5;
+        }
+
+        .remax-card .location {
+            font-size: 8.7px;
+            color: #6b7280;
+            margin-top: 4px;
+        }
+
+        /* Section Styles */
+        .section {
+            padding: 88px 0;
+        }
+
+        .section-gray {
+            background-color: #f9fafb;
+        }
+
+        .section-title {
+            font-size: 25.5px;
+            font-weight: 600;
+            text-align: center;
+            margin-bottom: 48px;
+            color: #1f1f1f;
+        }
+
+        /* Cards */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 32px;
+            max-width: 1216px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background-color: white;
+            border-radius: 12px;
+            padding: 32px;
+            box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.05);
+        }
+
+        .card-icon {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 24px;
+        }
+
+        .card-icon.blue {
+            background-color: rgba(0, 84, 164, 0.1);
+        }
+
+        .card-icon.red {
+            background-color: rgba(217, 38, 28, 0.1);
+        }
+
+        .card-content {
+            margin-left: 88px;
+            margin-top: -88px;
+        }
+
+        .card h3 {
+            font-size: 17px;
+            font-weight: 500;
+            margin-bottom: 12px;
+            color: #1f1f1f;
+        }
+
+        .card p {
+            font-size: 13.6px;
+            color: #4b5563;
+            line-height: 24px;
+            margin-bottom: 16px;
+        }
+
+        /* Timeline */
+        .timeline {
+            max-width: 768px;
+            margin: 0 auto;
+        }
+
+        .timeline-item {
+            position: relative;
+            padding-left: 40px;
+            padding-bottom: 44px;
+            border-left: 2px solid #e5e7eb;
+        }
+
+        .timeline-item:last-child {
+            border-left: none;
+        }
+
+        .timeline-dot {
+            position: absolute;
+            left: -8px;
+            top: 0;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+        }
+
+        .timeline-dot.blue {
+            background-color: #0054a4;
+        }
+
+        .timeline-dot.red {
+            background-color: #d9261c;
+        }
+
+        .timeline-badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 9999px;
+            font-size: 12px;
+            font-weight: 500;
+            margin-bottom: 16px;
+        }
+
+        .timeline-badge.blue {
+            background-color: rgba(0, 84, 164, 0.1);
+            color: #0054a4;
+        }
+
+        .timeline-badge.red {
+            background-color: rgba(217, 38, 28, 0.1);
+            color: #d9261c;
+        }
+
+        .timeline-title {
+            font-size: 17px;
+            font-weight: 500;
+            margin-bottom: 12px;
+            color: #1f1f1f;
+        }
+
+        .timeline-description {
+            font-size: 13.6px;
+            color: #4b5563;
+            line-height: 24px;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background-color: #0054a4;
+            color: white;
+            padding: 88px 0;
+            text-align: center;
+        }
+
+        .cta-section h2 {
+            font-size: 25.5px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .cta-section p {
+            font-size: 15.3px;
+            color: rgba(255, 255, 255, 0.9);
+            line-height: 28px;
+            margin-bottom: 40px;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+        }
+
+        .btn-white {
+            background-color: white;
+            color: #0054a4;
+            padding: 14px 24px;
+            border-radius: 8px;
+            border: 1px solid #e5e7eb;
+            cursor: pointer;
+            font-size: 13.6px;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.05);
+        }
+
+        .btn-red {
+            background-color: #d9261c;
+            color: white;
+            padding: 14px 24px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            font-size: 13.6px;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Special Offer */
+        .special-offer {
+            background-color: #f9fafb;
+            border-radius: 12px;
+            padding: 48px;
+            max-width: 896px;
+            margin: 0 auto;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .special-offer::before {
+            content: '';
+            position: absolute;
+            width: 256px;
+            height: 256px;
+            border-radius: 50%;
+            background-color: rgba(0, 84, 164, 0.05);
+            top: -80px;
+            right: 100px;
+        }
+
+        .special-offer::after {
+            content: '';
+            position: absolute;
+            width: 256px;
+            height: 256px;
+            border-radius: 50%;
+            background-color: rgba(217, 38, 28, 0.05);
+            bottom: -100px;
+            left: 80px;
+        }
+
+        .offer-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: rgba(0, 84, 164, 0.1);
+            color: #0054a4;
+            padding: 8px 16px;
+            border-radius: 9999px;
+            font-size: 13.6px;
+            font-weight: 500;
+            margin-bottom: 24px;
+        }
+
+        .offer-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #111827;
+            color: #9ca3af;
+            padding: 48px 0 0;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 48px;
+            padding-bottom: 48px;
+            border-bottom: 1px solid #374151;
+        }
+
+        .footer-section h4 {
+            color: white;
+            font-size: 15.3px;
+            font-weight: 500;
+            margin-bottom: 20px;
+        }
+
+        .footer-section a {
+            display: block;
+            color: #d1d5db;
+            text-decoration: none;
+            font-size: 12px;
+            margin-bottom: 12px;
+        }
+
+        .footer-bottom {
+            padding: 32px 0;
+            text-align: center;
+            font-size: 12px;
+            color: #6b7280;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 16px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            width: 20px;
+            height: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        } */
+    </style>
+</head>
+<body>
+    <div class="page-wrapper">
+        <div class="page-container">
+            <div class="page-content">
+                
+                <!-- Header Component Placeholder -->
+                <div id="header-placeholder" data-current-page="about"></div>
+
+    <!-- Hero Section -->
+    <section class="bg-[#fdfbf7] px-[150px] py-[88px]">
+        <div class="flex gap-12 items-center">
+            <div class="flex-1">
+                <h1 class="text-[30.6px] font-bold text-gray-900 mb-4">About Serge Ouditt</h1>
+                <p class="text-[17px] text-gray-600 leading-[32px] mb-8">
+                    I'm not just a realtor in it for the commission. I'm a dedicated 
+                    professional with a unique background and approach, 
+                    committed to helping you build your dream space.
+                </p>
+                <div class="flex gap-4">
+                    <button class="bg-[#0054a4] text-white px-4 py-2.5 rounded-lg shadow-sm flex items-center gap-2 text-[11.9px] font-medium">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                        </svg>
+                        Call Me
+                    </button>
+                    <button class="border border-gray-300 text-gray-700 px-4 py-2.5 rounded-lg flex items-center gap-2 text-[11.9px] font-medium">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                        </svg>
+                        Send a Message
+                    </button>
+                </div>
+            </div>
+            <div class="relative w-[496px]">
+                <img src="http://localhost:3845/assets/e9badb14964bab567f4d8e88e2b266be604242c5.png" alt="Serge Ouditt" class="w-full rounded-[6.8px] shadow-lg">
+                <div class="absolute bottom-[-20px] right-[-20px] bg-white p-[14.4px] rounded-[6.8px] border border-gray-100 shadow-lg">
+                    <div class="text-[10.1px] font-medium text-gray-900 mb-1">RE/MAX</div>
+                    <div class="text-[17.3px] font-bold text-[#0054a4] leading-[27px]">
+                        Preferred<br>Realty
+                    </div>
+                    <div class="text-[8.7px] text-gray-500 mt-1">Windsor, Ontario</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section class="bg-gray-50 px-[150px] py-[88px]">
+        <h2 class="text-[25.5px] font-semibold text-center text-gray-900 mb-12">Education & Certifications</h2>
+        <div class="grid grid-cols-2 gap-8 max-w-[1216px] mx-auto">
+            <div class="bg-white rounded-xl p-8 shadow-sm">
+                <div class="flex gap-6">
+                    <div class="w-16 h-16 bg-blue-50 rounded-full flex items-center justify-center flex-shrink-0">
+                        <svg class="w-8 h-8 text-[#0054a4]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+                        </svg>
+                    </div>
+                    <div class="flex-1">
+                        <h3 class="text-[17px] font-medium text-gray-900 mb-3">Architectural Technology</h3>
+                        <p class="text-[13.6px] text-gray-600 leading-[24px] mb-4">
+                            My education in architectural technology gives me a unique perspective on properties. I can help you see the true potential in every space, identifying opportunities that others might miss.
+                        </p>
+                        <p class="text-[13.6px] text-gray-600 leading-[24px]">
+                            This background allows me to advise on layout improvements, renovation potential, and structural considerations that can significantly impact your home's value and livability.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white rounded-xl p-8 shadow-sm">
+                <div class="flex gap-6">
+                    <div class="w-16 h-16 bg-red-50 rounded-full flex items-center justify-center flex-shrink-0">
+                        <svg class="w-8 h-8 text-[#d9261c]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <div class="flex-1">
+                        <h3 class="text-[17px] font-medium text-gray-900 mb-3">Mortgage Agent Certification</h3>
+                        <p class="text-[13.6px] text-gray-600 leading-[24px] mb-4">
+                            As a certified mortgage agent, I understand the complexities of financing a home purchase. I can guide you through every step of the process, from pre-approval to closing.
+                        </p>
+                        <p class="text-[13.6px] text-gray-600 leading-[24px]">
+                            This knowledge allows me to help you make informed decisions about financing options, interest rates, and payment schedules, ensuring you get the best possible deal.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Experience -->
+    <section class="bg-[#fdfbf7] px-[150px] py-[88px]">
+        <h2 class="text-[25.5px] font-semibold text-center text-gray-900 mb-12">Professional Experience</h2>
+        <div class="max-w-[768px] mx-auto">
+            <div class="relative border-l-2 border-gray-200 pl-10 pb-11">
+                <div class="absolute -left-2 top-0 w-4 h-4 bg-[#0054a4] rounded-full"></div>
+                <span class="inline-block px-3 py-1 bg-blue-50 text-[#0054a4] text-[11.9px] font-medium rounded-full mb-4">2021 - Present</span>
+                <div class="flex items-center gap-2 mb-3">
+                    <svg class="w-5 h-5 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path>
+                    </svg>
+                    <h3 class="text-[17px] font-medium text-gray-900">Real Estate Agent at RE/MAX Preferred Realty</h3>
+                </div>
+                <p class="text-[13.6px] text-gray-600 leading-[24px] mb-4">
+                    As a new realtor, I bring fresh energy and dedication to every client relationship. My status as a 
+                    new agent means you're my top priority - I'm eager to build my reputation through your 
+                    satisfaction, not just closing deals.
+                </p>
+                <p class="text-[13.6px] text-gray-600 leading-[24px]">
+                    I take the time to truly listen to your needs, respond quickly to your questions, and go above and 
+                    beyond to ensure you find the perfect home.
+                </p>
+            </div>
+            <div class="relative border-l-2 border-gray-200 pl-10">
+                <div class="absolute -left-2 top-0 w-4 h-4 bg-[#d9261c] rounded-full"></div>
+                <span class="inline-block px-3 py-1 bg-red-50 text-[#d9261c] text-[11.9px] font-medium rounded-full mb-4">2019 - 2021</span>
+                <div class="flex items-center gap-2 mb-3">
+                    <svg class="w-5 h-5 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                    </svg>
+                    <h3 class="text-[17px] font-medium text-gray-900">Sales Consultant at The Brick</h3>
+                </div>
+                <p class="text-[13.6px] text-gray-600 leading-[24px] mb-4">
+                    During my two years at The Brick, I sold close to a million dollars worth of furniture, developing 
+                    deep expertise in home furnishings and interior design.
+                </p>
+                <p class="text-[13.6px] text-gray-600 leading-[24px]">
+                    This experience taught me how to listen to clients' needs, understand their style preferences, and 
+                    help them create cohesive, beautiful living spaces. I built strong relationships with both clients 
+                    and suppliers, skills that translate directly to my real estate practice.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- My Unique Approach -->
+    <section class="bg-gray-50 px-[150px] py-[88px]">
+        <h2 class="text-[25.5px] font-semibold text-center text-gray-900 mb-3">My Unique Approach</h2>
+        <p class="text-center text-[13.6px] text-gray-600 mb-12 max-w-[768px] mx-auto">
+            What sets me apart is my integrated approach to real estate and my commitment to building long-term 
+            relationships, not just closing deals.
+        </p>
+        <div class="grid grid-cols-2 gap-8 max-w-[896px] mx-auto">
+            <div class="bg-white rounded-xl p-8 shadow-sm">
+                <h3 class="text-[17px] font-medium text-gray-900 mb-4">Value-First Philosophy</h3>
+                <p class="text-[13.6px] text-gray-600 leading-[24px] mb-4">
+                    I believe in creating value for my clients first and 
+                    foremost. I'm not just a realtor in it for the 
+                    commission - I genuinely care about helping you 
+                    find the perfect home that meets your needs and 
+                    budget.
+                </p>
+                <p class="text-[13.6px] text-gray-600 leading-[24px]">
+                    I take the time to understand your unique 
+                    requirements, preferences, and constraints, then 
+                    work tirelessly to find properties that match your 
+                    criteria.
+                </p>
+            </div>
+            <div class="bg-white rounded-xl p-8 shadow-sm">
+                <h3 class="text-[17px] font-medium text-gray-900 mb-4">Relationship-Building</h3>
+                <p class="text-[13.6px] text-gray-600 leading-[24px] mb-4">
+                    I prioritize building genuine, long-term 
+                    relationships with my clients. I listen carefully, 
+                    respond promptly, and always go above and 
+                    beyond to ensure your satisfaction.
+                </p>
+                <p class="text-[13.6px] text-gray-600 leading-[24px]">
+                    My goal is to be your trusted real estate advisor 
+                    for life, not just for a single transaction. I want to 
+                    help you build your dream space now and be 
+                    there for your future real estate needs.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Brick Bundle Incentive -->
+    <section class="bg-[#fdfbf7] px-[150px] py-[88px]">
+        <div class="max-w-[896px] mx-auto">
+            <div class="bg-gray-50 rounded-xl p-12 relative overflow-hidden">
+                <div class="absolute w-64 h-64 bg-blue-50 rounded-full -top-20 right-24 opacity-50"></div>
+                <div class="absolute w-64 h-64 bg-red-50 rounded-full -bottom-24 left-20 opacity-50"></div>
+                <div class="relative z-10">
+                    <span class="inline-flex items-center gap-2 px-4 py-2 bg-blue-100 text-[#0054a4] text-[13.6px] font-medium rounded-full mb-6">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7"></path>
+                        </svg>
+                        Exclusive Offer
+                    </span>
+                    <h2 class="text-[25.5px] font-semibold text-gray-900 mb-5">The Brick Bundle Incentive</h2>
+                    <p class="text-[15.3px] text-gray-600 leading-[28px] mb-5">
+                        One of my key differentiators is my partnership with The Brick. When you buy a home with me, 
+                        I'll use part of my commission to help furnish your new space.
+                    </p>
+                    <p class="text-[13.6px] text-gray-600 leading-[24px] mb-8">
+                        This integrated approach means you can find your perfect home and furnish it beautifully, all through one 
+                        trusted source. It's my way of helping you truly build your dream space, from the foundation to the 
+                        finishing touches.
+                    </p>
+                    <button class="bg-[#d9261c] text-white px-6 py-2.5 rounded-lg shadow-sm text-[11.9px] font-medium hover:bg-[#c22018] transition-colors">
+                        Learn More About The Brick Bundle
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="bg-[#0054a4] px-[150px] py-[88px]">
+        <div class="max-w-[768px] mx-auto text-center">
+            <h2 class="text-[25.5px] font-semibold text-white mb-5">Let's Work Together</h2>
+            <p class="text-[15.3px] text-white/90 leading-[28px] mb-10">
+                I'm eager to help you find and furnish your perfect home. Let's start a conversation about 
+                your real estate needs and how I can assist you.
+            </p>
+            <div class="flex gap-4 justify-center">
+                <button class="bg-white text-[#0054a4] px-6 py-3 rounded-lg border border-gray-200 shadow-sm flex items-center gap-2 text-[13.6px] font-medium hover:bg-gray-50 transition-colors">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                    </svg>
+                    Call Serge
+                </button>
+                <button class="bg-[#d9261c] text-white px-6 py-3 rounded-lg shadow-sm flex items-center gap-2 text-[13.6px] font-medium hover:bg-[#c22018] transition-colors">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                    </svg>
+                    Book a Consultation
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Component Placeholder -->
+    <div id="footer-placeholder"></div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Load the components script -->
+    <script src="components.js"></script>
+</body>
+</html>

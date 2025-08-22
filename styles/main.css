@@ -1,0 +1,181 @@
+/* Tailwind CSS 4.0 Main Configuration */
+
+/* Import fonts first (must be before Tailwind) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Import custom theme */
+@import "theme.css";
+
+/* Import Tailwind CSS 4.0 */
+@import "tailwindcss";
+
+/* Custom utility classes and components */
+@layer components {
+  /* Header Component Styles */
+  .header-wrapper {
+    @apply box-border flex items-start justify-between px-[150px] py-5 relative shrink-0 w-full border-b-2 border-dad4cc;
+  }
+  
+  .logo-group {
+    @apply flex gap-8 items-center justify-center relative shrink-0;
+  }
+  
+  .logo-icon {
+    @apply bg-center bg-cover bg-no-repeat shrink-0 size-[60px];
+  }
+  
+  .logo-text {
+    @apply font-medium leading-[0] not-italic relative shrink-0 text-primary text-[20px] text-nowrap tracking-[-0.1px];
+  }
+  
+  .business-icons {
+    @apply flex gap-6 items-center justify-start relative shrink-0;
+  }
+  
+  .nav-wrapper {
+    @apply box-border flex gap-8 items-center justify-start px-5 py-0 relative self-stretch shrink-0;
+  }
+  
+  .nav-link {
+    @apply font-normal leading-[0] not-italic relative shrink-0 text-black hover:text-accent text-[16px] text-nowrap transition-colors;
+  }
+  
+  .nav-link-active {
+    @apply text-accent;
+  }
+  
+  .cta-button {
+    @apply bg-accent hover:bg-accent-dark box-border flex gap-2 items-center justify-center overflow-clip px-6 py-4 relative rounded-[9999px] shrink-0 transition-colors;
+  }
+  
+  .cta-button-text {
+    @apply font-normal leading-[0] not-italic relative shrink-0 text-primary text-[13px] text-nowrap tracking-[0.13px];
+  }
+  
+  /* Footer Component Styles */
+  .footer-wrapper {
+    @apply flex flex-col gap-[50px] items-center justify-start relative shrink-0 w-full border border-black;
+  }
+  
+  .footer-section {
+    @apply bg-footer box-border flex flex-col gap-2 items-start justify-center px-[150px] py-12 relative shrink-0 w-full;
+  }
+  
+  .footer-layout {
+    @apply flex flex-col gap-10 items-start justify-start relative rounded-lg shrink-0 w-full;
+  }
+  
+  .footer-link-group {
+    @apply flex items-start justify-between relative shrink-0 w-full;
+  }
+  
+  .footer-nav-links {
+    @apply flex flex-col items-start justify-between relative self-stretch shrink-0;
+  }
+  
+  .footer-nav {
+    @apply flex font-normal gap-8 items-center justify-start leading-[0] not-italic relative shrink-0 text-black text-[16px] text-nowrap;
+  }
+  
+  .footer-cta {
+    @apply flex flex-col gap-4 items-start justify-start relative shrink-0;
+  }
+  
+  .footer-copyright {
+    @apply flex items-center justify-between relative shrink-0 w-full;
+  }
+  
+  .social-icons {
+    @apply flex gap-2 items-center justify-center relative shrink-0;
+  }
+  
+  /* Page Layout Components */
+  .page-wrapper {
+    @apply relative size-full bg-background;
+  }
+  
+  .page-container {
+    @apply relative size-full;
+  }
+  
+  .page-content {
+    @apply flex flex-col items-start justify-center relative size-full;
+  }
+  
+  /* Hero Section Styles */
+  .hero-wrapper {
+    @apply bg-center bg-cover bg-no-repeat box-border flex gap-12 items-center justify-center px-[150px] py-[88px] relative shrink-0 w-full;
+  }
+  
+  .hero-content {
+    @apply bg-[rgba(253,251,247,0.3)] box-border flex flex-col gap-20 items-center justify-start px-10 py-8 relative rounded-3xl shrink-0;
+  }
+  
+  .hero-title {
+    @apply font-semibold relative shrink-0 text-[61px] tracking-[-1.22px] text-primary text-center leading-[1.1];
+  }
+  
+  .hero-subtitle {
+    @apply font-normal relative shrink-0 text-[39px] tracking-[-0.585px] text-primary text-center leading-[1.2];
+  }
+  
+  /* Section Styles */
+  .section-wrapper {
+    @apply box-border flex gap-12 items-center justify-center px-[150px] py-[88px] relative shrink-0 w-full;
+  }
+  
+  .section-content {
+    @apply basis-0 flex flex-col gap-16 grow items-center justify-center min-h-px min-w-px relative shrink-0;
+  }
+  
+  .section-title {
+    @apply font-medium leading-[0] not-italic relative shrink-0 text-primary text-[39px] text-nowrap tracking-[-0.585px];
+  }
+  
+  /* Card Styles */
+  .card {
+    @apply bg-white relative rounded-bl-[16px] rounded-br-[16px] shrink-0 w-full border-b border-l border-r border-dad4cc;
+  }
+  
+  .card-content {
+    @apply box-border flex flex-col gap-[14.426px] items-start justify-start leading-[0] not-italic overflow-clip px-[14.426px] py-[19.836px] relative text-primary w-full;
+  }
+  
+  /* Responsive utilities */
+  @media (max-width: 768px) {
+    .header-wrapper,
+    .section-wrapper,
+    .footer-section {
+      @apply px-8;
+    }
+    
+    .nav-wrapper {
+      @apply hidden md:flex;
+    }
+    
+    .hero-title {
+      @apply text-[40px];
+    }
+    
+    .hero-subtitle {
+      @apply text-[28px];
+    }
+  }
+}
+
+/* Custom base styles */
+@layer base {
+  body {
+    font-family: var(--font-body);
+    color: var(--color-primary);
+    background-color: var(--color-background);
+  }
+  
+  a {
+    text-decoration: none;
+  }
+  
+  p {
+    margin: 0;
+  }
+}

@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Serge Ouditt</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* All old styles commented out to prevent conflicts
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 32px;
+        }
+
+        header {
+            background: #fdfbf7;
+            box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.05);
+            padding: 16px 0;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            color: #1f1f1f;
+        }
+
+        .logo-icon {
+            width: 28px;
+            height: 28px;
+            background: #c6a77f;
+            border-radius: 50%;
+        }
+
+        .logo-text {
+            font-weight: 500;
+            font-size: 16px;
+        }
+
+        .business-icons {
+            display: flex;
+            gap: 8px;
+        }
+
+        .business-icon {
+            height: 24px;
+            width: auto;
+        }
+
+        nav {
+            display: flex;
+            gap: 24px;
+        }
+
+        nav a {
+            color: #1f1f1f;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        nav a.active {
+            color: #0043fe;
+            text-decoration: underline;
+        }
+
+        .cta-button {
+            background: #c6a77f;
+            color: #1f1f1f;
+            padding: 8px 16px;
+            border-radius: 9999px;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .phone-icon {
+            width: 13px;
+            height: 13px;
+        }
+
+        .main-content {
+            padding: 64px 0;
+        }
+
+        .page-header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+
+        .page-header h1 {
+            font-size: 30px;
+            font-weight: bold;
+            margin-bottom: 16px;
+        }
+
+        .page-header p {
+            font-size: 17px;
+            color: #4b5563;
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            margin-top: 48px;
+        }
+
+        .info-card {
+            background: white;
+            border: 1px solid #e5e7eb;
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 24px;
+            display: flex;
+            gap: 16px;
+        }
+
+        .info-icon {
+            width: 48px;
+            height: 48px;
+            background: rgba(0, 84, 164, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .info-content h3 {
+            font-size: 14px;
+            font-weight: 500;
+            margin-bottom: 4px;
+        }
+
+        .info-content p {
+            font-size: 14px;
+            color: #4b5563;
+            margin-bottom: 8px;
+        }
+
+        .info-content small {
+            font-size: 12px;
+            color: #6b7280;
+        }
+
+        .section-title {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 24px;
+        }
+
+        .consultation-card {
+            background: white;
+            border-radius: 12px;
+            padding: 32px;
+            box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .consultation-header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        .consultation-icon {
+            width: 48px;
+            height: 48px;
+            background: rgba(217, 38, 28, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .calendly-box {
+            background: #f9fafb;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            padding: 25px;
+            text-align: center;
+            margin-top: 24px;
+        }
+
+        .book-btn {
+            background: #d9261c;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            font-weight: 500;
+            margin-top: 16px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .form-card {
+            background: white;
+            border-radius: 12px;
+            padding: 32px;
+            box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .form-group {
+            margin-bottom: 24px;
+        }
+
+        label {
+            display: block;
+            font-size: 12px;
+            font-weight: 500;
+            color: #374151;
+            margin-bottom: 8px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        textarea {
+            width: 100%;
+            padding: 9px 17px;
+            border: 1px solid #d1d5db;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        input::placeholder,
+        textarea::placeholder {
+            color: #cccccc;
+        }
+
+        textarea {
+            min-height: 160px;
+            resize: vertical;
+        }
+
+        .checkbox-group {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-top: 8px;
+        }
+
+        .checkbox-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .checkbox-item input {
+            width: 16px;
+            height: 16px;
+        }
+
+        .submit-btn {
+            background: #0054a4;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            font-weight: 500;
+            width: 100%;
+            margin-top: 16px;
+        }
+
+        .form-note {
+            text-align: center;
+            color: #6b7280;
+            font-size: 12px;
+            margin-top: 16px;
+        }
+
+        footer {
+            background: #111827;
+            color: #d1d5db;
+            padding: 48px 0;
+            margin-top: 64px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 48px;
+            margin-bottom: 48px;
+        }
+
+        .footer-section h3 {
+            color: white;
+            font-size: 15px;
+            font-weight: 500;
+            margin-bottom: 16px;
+        }
+
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+
+        .footer-logo-icon {
+            width: 40px;
+            height: 40px;
+            background: white;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: #0054a4;
+            position: relative;
+        }
+
+        .footer-logo-dot {
+            position: absolute;
+            width: 16px;
+            height: 16px;
+            background: #d9261c;
+            border-radius: 50%;
+            border: 2px solid #111827;
+            bottom: -4px;
+            right: -4px;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 8px;
+        }
+
+        .footer-links a {
+            color: #d1d5db;
+            text-decoration: none;
+            font-size: 12px;
+        }
+
+        .footer-contact {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 12px;
+            font-size: 12px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 16px;
+            margin-top: 16px;
+        }
+
+        .social-links a {
+            color: #d1d5db;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #374151;
+            padding-top: 32px;
+            text-align: center;
+            font-size: 12px;
+            color: #9ca3af;
+        }
+
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                gap: 16px;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+
+            .checkbox-group {
+                grid-template-columns: 1fr;
+            }
+        } */
+    </style>
+</head>
+<body>
+    <div class="page-wrapper">
+        <div class="page-container">
+            <div class="page-content">
+                
+                <!-- Header Component Placeholder -->
+                <div id="header-placeholder" data-current-page="contact"></div>
+
+                <!-- Main Content -->
+                <main class="bg-[#fdfbf7] px-16 py-16">
+                    <div class="max-w-6xl mx-auto">
+                        <!-- Page Header -->
+                        <div class="text-center mb-12">
+                            <h1 class="text-3xl font-bold text-gray-900 mb-4">Get in Touch</h1>
+                            <p class="text-lg text-gray-600">I'm eager to help you find and furnish your perfect home. Let's start a conversation.</p>
+                        </div>
+
+                        <!-- Content Grid -->
+                        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                            <!-- Left Column -->
+                            <div>
+                                <!-- Contact Information -->
+                                <h2 class="text-xl font-semibold text-gray-900 mb-6">Contact Information</h2>
+                                
+                                <!-- Phone Card -->
+                                <div class="bg-white rounded-xl border border-gray-100 p-6 flex gap-4 mb-6">
+                                    <div class="w-12 h-12 bg-blue-50 rounded-full flex items-center justify-center flex-shrink-0">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="#0054a4">
+                                            <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 00-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-sm font-medium text-gray-900 mb-1">Phone</h3>
+                                        <p class="text-sm text-gray-600 mb-2">+1 (234) 567-8901</p>
+                                        <p class="text-xs text-gray-500">Available Monday-Friday, 9am-7pm and weekends by appointment</p>
+                                    </div>
+                                </div>
+
+                                <!-- Email Card -->
+                                <div class="bg-white rounded-xl border border-gray-100 p-6 flex gap-4 mb-6">
+                                    <div class="w-12 h-12 bg-blue-50 rounded-full flex items-center justify-center flex-shrink-0">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="#0054a4">
+                                            <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-sm font-medium text-gray-900 mb-1">Email</h3>
+                                        <p class="text-sm text-gray-600 mb-2">sergei@remax.com</p>
+                                        <p class="text-xs text-gray-500">I respond to all inquiries within 24 hours</p>
+                                    </div>
+                                </div>
+
+                                <!-- Office Location Card -->
+                                <div class="bg-white rounded-xl border border-gray-100 p-6 flex gap-4 mb-12">
+                                    <div class="w-12 h-12 bg-blue-50 rounded-full flex items-center justify-center flex-shrink-0">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="#0054a4">
+                                            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-sm font-medium text-gray-900 mb-1">Office Location</h3>
+                                        <p class="text-sm text-gray-600">RE/MAX Preferred Realty</p>
+                                        <p class="text-sm text-gray-600 mb-2">Windsor, Ontario</p>
+                                        <p class="text-xs text-gray-500">Available for in-person meetings by appointment</p>
+                                    </div>
+                                </div>
+
+                                <!-- Book a Consultation -->
+                                <h2 class="text-xl font-semibold text-gray-900 mb-6">Book a Consultation</h2>
+                                
+                                <div class="bg-white rounded-xl shadow-md p-8">
+                                    <div class="flex items-center gap-4 mb-6">
+                                        <div class="w-12 h-12 bg-red-50 rounded-full flex items-center justify-center">
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="#d9261c">
+                                                <path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11zM7 10h5v5H7z"/>
+                                            </svg>
+                                        </div>
+                                        <h3 class="text-base font-medium text-gray-900">Schedule a Meeting</h3>
+                                    </div>
+                                    <p class="text-sm text-gray-600 mb-6">
+                                        Use my online booking system to schedule a consultation at a time that works for you.
+                                    </p>
+                                    <div class="bg-gray-50 border border-gray-100 rounded-lg p-6 text-center">
+                                        <p class="text-sm text-gray-700 mb-4">
+                                            Click the button below to access my Calendly scheduling page.
+                                        </p>
+                                        <button class="bg-[#d9261c] text-white px-6 py-3 rounded-lg font-medium inline-flex items-center gap-2 hover:bg-red-700 transition-colors">
+                                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                                <path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11zM7 10h5v5H7z"/>
+                                            </svg>
+                                            Book Appointment
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Right Column -->
+                            <div>
+                                <h2 class="text-xl font-semibold text-gray-900 mb-6">Submit Your Requirements</h2>
+                                
+                                <div class="bg-white rounded-xl shadow-md p-8">
+                                    <form>
+                                        <!-- Full Name -->
+                                        <div class="mb-6">
+                                            <label for="name" class="block text-xs font-medium text-gray-700 mb-2">Full Name</label>
+                                            <input type="text" id="name" name="name" placeholder="John Doe" required
+                                                class="w-full px-4 py-2 border border-gray-300 rounded-lg text-base placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+                                        </div>
+
+                                        <!-- Email Address -->
+                                        <div class="mb-6">
+                                            <label for="email" class="block text-xs font-medium text-gray-700 mb-2">Email Address</label>
+                                            <input type="email" id="email" name="email" placeholder="john@example.com" required
+                                                class="w-full px-4 py-2 border border-gray-300 rounded-lg text-base placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+                                        </div>
+
+                                        <!-- Phone Number -->
+                                        <div class="mb-6">
+                                            <label for="phone" class="block text-xs font-medium text-gray-700 mb-2">Phone Number</label>
+                                            <input type="tel" id="phone" name="phone" placeholder="(123) 456-7890"
+                                                class="w-full px-4 py-2 border border-gray-300 rounded-lg text-base placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+                                        </div>
+
+                                        <!-- I'm Interested In -->
+                                        <div class="mb-6">
+                                            <label class="block text-xs font-medium text-gray-700 mb-2">I'm Interested In:</label>
+                                            <div class="grid grid-cols-2 gap-4">
+                                                <div class="flex items-center gap-2">
+                                                    <input type="checkbox" id="buying" name="interest" value="buying"
+                                                        class="w-4 h-4 text-blue-600 border-gray-300 rounded focus:ring-blue-500">
+                                                    <label for="buying" class="text-sm text-gray-700">Buying a Home</label>
+                                                </div>
+                                                <div class="flex items-center gap-2">
+                                                    <input type="checkbox" id="selling" name="interest" value="selling"
+                                                        class="w-4 h-4 text-blue-600 border-gray-300 rounded focus:ring-blue-500">
+                                                    <label for="selling" class="text-sm text-gray-700">Selling a Home</label>
+                                                </div>
+                                                <div class="flex items-center gap-2">
+                                                    <input type="checkbox" id="furniture" name="interest" value="furniture"
+                                                        class="w-4 h-4 text-blue-600 border-gray-300 rounded focus:ring-blue-500">
+                                                    <label for="furniture" class="text-sm text-gray-700">Furniture Options</label>
+                                                </div>
+                                                <div class="flex items-center gap-2">
+                                                    <input type="checkbox" id="other" name="interest" value="other"
+                                                        class="w-4 h-4 text-blue-600 border-gray-300 rounded focus:ring-blue-500">
+                                                    <label for="other" class="text-sm text-gray-700">Other</label>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- Your Specific Requirements -->
+                                        <div class="mb-6">
+                                            <label for="requirements" class="block text-xs font-medium text-gray-700 mb-2">Your Specific Requirements</label>
+                                            <textarea id="requirements" name="requirements" rows="6"
+                                                placeholder="Please describe what you're looking for in a home (location, size, budget, etc.) or any furniture needs you have."
+                                                class="w-full px-4 py-2 border border-gray-300 rounded-lg text-base placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"></textarea>
+                                        </div>
+
+                                        <!-- Submit Button -->
+                                        <button type="submit" class="w-full bg-[#0054a4] text-white py-3 rounded-lg font-medium hover:bg-blue-700 transition-colors">
+                                            Submit Requirements
+                                        </button>
+                                        <p class="text-center text-xs text-gray-500 mt-4">I'll respond to your inquiry within 24 hours.</p>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </main>
+
+                <!-- Footer Component Placeholder -->
+                <div id="footer-placeholder"></div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Load the components script -->
+    <script src="components.js"></script>
+</body>
+</html>

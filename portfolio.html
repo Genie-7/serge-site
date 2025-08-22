@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Serge Ouditt</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .stat-icon {
+            background: linear-gradient(135deg, #c6a77f 0%, #8B7355 100%);
+        }
+        .chart-bar {
+            background: linear-gradient(to top, #c6a77f 0%, #c6a77f 60%, transparent 60%);
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Header Component Placeholder -->
+    <div id="header-placeholder" data-current-page="portfolio"></div>
+
+    <!-- Hero Section -->
+    <section class="px-[150px] py-[60px] text-center">
+        <h1 class="text-[48px] font-bold mb-4 text-[#1f1f1f]">Building Your Dream Space</h1>
+        <p class="text-[#6b6b6b] text-[18px] mb-8 leading-[1.8] max-w-[800px] mx-auto">
+            Discover your perfect property with our expert real estate services. From modern apartments to luxury estates, 
+            we make your property dreams a reality with personalized guidance every step of the way.
+        </p>
+    </section>
+
+    <!-- Featured Image with Overlay -->
+    <div class="relative max-w-[1200px] mx-auto mb-[80px] px-[150px]">
+        <div class="relative rounded-xl overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=1200&h=500&fit=crop" 
+                 alt="Modern living room" 
+                 class="w-full h-[500px] object-cover">
+            <div class="absolute bottom-8 left-8 bg-white/95 px-6 py-4 rounded-lg max-w-[400px]">
+                <p class="text-[14px] text-[#333] leading-relaxed">
+                    "Our experts turn any idea into reality, whether traditional or innovative, bringing your vision to life."
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Stats Section -->
+    <section class="flex justify-center gap-32 px-[150px] py-16 bg-[#f8f8f8]">
+        <div class="text-center">
+            <div class="w-16 h-16 mx-auto mb-4 stat-icon rounded-full flex items-center justify-center">
+                <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                    <path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"></path>
+                </svg>
+            </div>
+            <div class="text-[36px] font-bold text-[#1f1f1f] mb-2">500+</div>
+            <div class="text-[#6b6b6b] text-[14px]">Properties Sold</div>
+        </div>
+        <div class="text-center">
+            <div class="w-16 h-16 mx-auto mb-4 stat-icon rounded-full flex items-center justify-center">
+                <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                    <path d="M9 6a3 3 0 11-6 0 3 3 0 016 0zM17 6a3 3 0 11-6 0 3 3 0 016 0zM12.93 17c.046-.327.07-.66.07-1a6.97 6.97 0 00-1.5-4.33A5 5 0 0119 16v1h-6.07zM6 11a5 5 0 015 5v1H1v-1a5 5 0 015-5z"></path>
+                </svg>
+            </div>
+            <div class="text-[36px] font-bold text-[#1f1f1f] mb-2">1000+</div>
+            <div class="text-[#6b6b6b] text-[14px]">Happy Clients</div>
+        </div>
+        <div class="text-center">
+            <div class="w-16 h-16 mx-auto mb-4 stat-icon rounded-full flex items-center justify-center">
+                <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                    <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z"></path>
+                </svg>
+            </div>
+            <div class="text-[36px] font-bold text-[#1f1f1f] mb-2">50+</div>
+            <div class="text-[#6b6b6b] text-[14px]">Expert Agents</div>
+        </div>
+    </section>
+
+    <!-- Two Column Section - Your Home Furnished -->
+    <section class="px-[150px] py-20">
+        <div class="grid grid-cols-2 gap-20 items-center">
+            <div>
+                <h2 class="text-[40px] font-bold mb-6 text-[#1f1f1f]">
+                    Your Home. <span class="text-[#c6a77f]">Furnished. On Me</span>
+                </h2>
+                <p class="text-[#6b6b6b] text-[16px] mb-8 leading-relaxed">
+                    At our studio, we understand the importance of well-designed spaces. 
+                    Our expert team ensures every property is thoughtfully furnished to maximize both comfort and appeal, 
+                    creating environments that truly feel like home from the moment you step inside.
+                </p>
+                
+                <ul class="space-y-4 mb-10">
+                    <li class="flex items-start gap-3">
+                        <svg class="w-5 h-5 text-[#c6a77f] mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                        </svg>
+                        <span class="text-[#6b6b6b]">Custom furniture designs tailored to each space</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <svg class="w-5 h-5 text-[#c6a77f] mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                        </svg>
+                        <span class="text-[#6b6b6b]">Professional space optimization and styling</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <svg class="w-5 h-5 text-[#c6a77f] mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                        </svg>
+                        <span class="text-[#6b6b6b]">Move-in ready properties with modern amenities</span>
+                    </li>
+                </ul>
+                
+                <button class="bg-[#DC3545] hover:bg-[#c82333] text-white px-8 py-3 rounded-md font-medium transition-colors">
+                    Learn More
+                </button>
+            </div>
+            
+            <div class="grid grid-cols-2 gap-4">
+                <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=300&h=250&fit=crop" 
+                     alt="Kitchen" 
+                     class="rounded-lg w-full h-[250px] object-cover">
+                <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=300&h=250&fit=crop" 
+                     alt="Living room" 
+                     class="rounded-lg w-full h-[250px] object-cover">
+                <img src="https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?w=300&h=250&fit=crop" 
+                     alt="Bedroom" 
+                     class="rounded-lg w-full h-[250px] object-cover">
+                <img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae?w=300&h=250&fit=crop" 
+                     alt="Bathroom" 
+                     class="rounded-lg w-full h-[250px] object-cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- Market Insights Section -->
+    <section class="bg-[#f8f8f8] px-[150px] py-20">
+        <h2 class="text-[40px] font-bold text-center mb-16 text-[#1f1f1f]">Windsor Market Insights</h2>
+        
+        <div class="grid grid-cols-3 gap-12">
+            <!-- Days on Market -->
+            <div class="bg-white p-8 rounded-lg text-center">
+                <div class="text-[#6b6b6b] text-[14px] mb-2">AVG DAYS ON MARKET</div>
+                <div class="text-[48px] font-bold text-[#c6a77f] mb-2">42</div>
+                <div class="text-[#6b6b6b] text-[14px] mb-6">Properties Listed This Month</div>
+                <div class="h-32 flex items-end justify-center gap-2">
+                    <div class="w-8 chart-bar rounded-t" style="height: 60%"></div>
+                    <div class="w-8 chart-bar rounded-t" style="height: 80%"></div>
+                    <div class="w-8 chart-bar rounded-t" style="height: 45%"></div>
+                    <div class="w-8 chart-bar rounded-t" style="height: 90%"></div>
+                    <div class="w-8 chart-bar rounded-t" style="height: 70%"></div>
+                </div>
+            </div>
+
+            <!-- Properties Listed -->
+            <div class="bg-white p-8 rounded-lg text-center">
+                <div class="text-[#6b6b6b] text-[14px] mb-2">PROPERTIES LISTED</div>
+                <div class="text-[48px] font-bold text-[#c6a77f] mb-2">98</div>
+                <div class="text-[#6b6b6b] text-[14px] mb-6">Average Days on Market</div>
+                <div class="h-32 flex items-end justify-center gap-2">
+                    <div class="w-8 chart-bar rounded-t" style="height: 70%"></div>
+                    <div class="w-8 chart-bar rounded-t" style="height: 85%"></div>
+                    <div class="w-8 chart-bar rounded-t" style="height: 60%"></div>
+                    <div class="w-8 chart-bar rounded-t" style="height: 75%"></div>
+                    <div class="w-8 chart-bar rounded-t" style="height: 90%"></div>
+                </div>
+            </div>
+
+            <!-- Median Sale Price -->
+            <div class="bg-white p-8 rounded-lg text-center">
+                <div class="text-[#6b6b6b] text-[14px] mb-2">MEDIAN SALE PRICE</div>
+                <div class="text-[48px] font-bold text-[#c6a77f] mb-2">$425,000</div>
+                <div class="text-[#6b6b6b] text-[14px] mb-6">Year over Year Growth +5.2%</div>
+                <div class="h-32 flex items-end justify-center gap-2">
+                    <div class="w-8 chart-bar rounded-t" style="height: 50%"></div>
+                    <div class="w-8 chart-bar rounded-t" style="height: 65%"></div>
+                    <div class="w-8 chart-bar rounded-t" style="height: 75%"></div>
+                    <div class="w-8 chart-bar rounded-t" style="height: 85%"></div>
+                    <div class="w-8 chart-bar rounded-t" style="height: 95%"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-8">
+            <p class="text-[#6b6b6b] text-[14px]">*Data Compilation: Realtor.ca, 2024</p>
+        </div>
+    </section>
+
+    <!-- Featured Properties Section -->
+    <section class="px-[150px] py-20">
+        <h2 class="text-[40px] font-bold mb-16 text-[#1f1f1f]">Featured Properties</h2>
+        
+        <div class="grid grid-cols-3 gap-8">
+            <!-- Main Featured Property -->
+            <div class="col-span-2">
+                <div class="relative rounded-lg overflow-hidden h-[500px]">
+                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&h=500&fit=crop" 
+                         alt="Modern luxury home" 
+                         class="w-full h-full object-cover">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-8">
+                        <h3 class="text-white text-[24px] font-bold mb-2">Modern Luxury Estate</h3>
+                        <p class="text-white/90 text-[16px] mb-4">123 Riverside Drive, Windsor ON</p>
+                        <div class="flex gap-6 text-white/80 text-[14px]">
+                            <span>5 Beds</span>
+                            <span>4 Baths</span>
+                            <span>4,500 sq ft</span>
+                            <span class="ml-auto text-white font-bold text-[20px]">$1,250,000</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="bg-[#f8f8f8] p-8 rounded-lg">
+                <h3 class="text-[24px] font-bold mb-6 text-[#1f1f1f]">Schedule a Viewing</h3>
+                <form class="space-y-4">
+                    <div>
+                        <label class="block text-[#6b6b6b] text-[14px] mb-2">Full Name</label>
+                        <input type="text" 
+                               placeholder="Enter your name" 
+                               class="w-full px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:border-[#c6a77f]">
+                    </div>
+                    <div>
+                        <label class="block text-[#6b6b6b] text-[14px] mb-2">Email</label>
+                        <input type="email" 
+                               placeholder="your.email@example.com" 
+                               class="w-full px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:border-[#c6a77f]">
+                    </div>
+                    <div>
+                        <label class="block text-[#6b6b6b] text-[14px] mb-2">Phone</label>
+                        <input type="tel" 
+                               placeholder="(555) 123-4567" 
+                               class="w-full px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:border-[#c6a77f]">
+                    </div>
+                    <div>
+                        <label class="block text-[#6b6b6b] text-[14px] mb-2">Property Type</label>
+                        <select class="w-full px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:border-[#c6a77f]">
+                            <option>Select property type</option>
+                            <option>Single Family Home</option>
+                            <option>Condo</option>
+                            <option>Townhouse</option>
+                            <option>Multi-Family</option>
+                        </select>
+                    </div>
+                    <button type="submit" 
+                            class="w-full bg-[#007BFF] hover:bg-[#0056b3] text-white py-3 rounded-md font-medium transition-colors">
+                        Schedule Viewing
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Additional Properties Grid -->
+        <div class="grid grid-cols-3 gap-8 mt-8">
+            <div class="rounded-lg overflow-hidden bg-white shadow-lg">
+                <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=400&h=250&fit=crop" 
+                     alt="Property" 
+                     class="w-full h-[250px] object-cover">
+                <div class="p-6">
+                    <h4 class="text-[20px] font-bold mb-2 text-[#1f1f1f]">Contemporary Villa</h4>
+                    <p class="text-[#6b6b6b] text-[14px] mb-3">456 Oak Street, Windsor ON</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-[#6b6b6b] text-[14px]">3 Beds • 2 Baths</span>
+                        <span class="text-[#c6a77f] font-bold text-[18px]">$650,000</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="rounded-lg overflow-hidden bg-white shadow-lg">
+                <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=400&h=250&fit=crop" 
+                     alt="Property" 
+                     class="w-full h-[250px] object-cover">
+                <div class="p-6">
+                    <h4 class="text-[20px] font-bold mb-2 text-[#1f1f1f]">Downtown Condo</h4>
+                    <p class="text-[#6b6b6b] text-[14px] mb-3">789 Main Street, Windsor ON</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-[#6b6b6b] text-[14px]">2 Beds • 2 Baths</span>
+                        <span class="text-[#c6a77f] font-bold text-[18px]">$425,000</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="rounded-lg overflow-hidden bg-white shadow-lg">
+                <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=400&h=250&fit=crop" 
+                     alt="Property" 
+                     class="w-full h-[250px] object-cover">
+                <div class="p-6">
+                    <h4 class="text-[20px] font-bold mb-2 text-[#1f1f1f]">Family Estate</h4>
+                    <p class="text-[#6b6b6b] text-[14px] mb-3">321 Park Avenue, Windsor ON</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-[#6b6b6b] text-[14px]">4 Beds • 3 Baths</span>
+                        <span class="text-[#c6a77f] font-bold text-[18px]">$875,000</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="bg-[#1E5BA8] px-[150px] py-20 text-center">
+        <h2 class="text-white text-[40px] font-bold mb-4">Ready to build your dream space?</h2>
+        <p class="text-white/90 text-[18px] mb-10 max-w-[600px] mx-auto">
+            Let our experienced team guide you to your perfect property. Start your journey today!
+        </p>
+        <div class="flex gap-4 justify-center">
+            <button class="bg-white text-[#1E5BA8] px-8 py-3 rounded-md font-medium hover:shadow-lg transition-shadow">
+                Start Searching
+            </button>
+            <button class="border-2 border-white text-white px-8 py-3 rounded-md font-medium hover:bg-white/10 transition-colors">
+                Contact an Agent
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer Component Placeholder -->
+    <div id="footer-placeholder"></div>
+    
+    <!-- Load the components script -->
+    <script src="components.js"></script>
+</body>
+</html>
